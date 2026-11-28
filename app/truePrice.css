@@ -452,3 +452,50 @@ section { padding: 48px 0 0; }
   .chart-value { flex-basis: 150px; font-size: 13px; }
   .not-a-deal { padding: 16px; }
 }
+
+/* ---- Loop-back #2: narrow-desktop compaction (721–1280 px) ---- */
+/* Why: at 1280x800 two framings miss by a few px (QC retake-2 R2-QC-1/2).
+   The content column is capped at 1180 px, so 1280 and 1440 render
+   identically — scoping to <=1280 px keeps the 1440 layout pixel-identical
+   and the 390 px phone untouched (mobile breakpoint ends at 720 px).
+   ONLY spacing/margins change: no text, price, verdict, font size, or
+   control behaviour; every button/chip stays >=44 px tall.
+   T1 (Shot 1, scroll 0): hero + finder-bar savings above the VERDICT chip
+   row total 71 px (chip bottom 846 -> ~775, must be <=800).
+   T2 (Shot 4): #not-a-deal card + chart savings total 92 px
+   (span D15-top -> Gaming-bottom 812 -> ~720, must be <=733). */
+@media (min-width: 721px) and (max-width: 1280px) {
+  /* T1 — hero: 16+8+8+8+8 = 48 px */
+  .hero { padding-top: 32px; }
+  .hero-sub { margin-bottom: 8px; }
+  .hero-message { margin-bottom: 16px; }
+  .hero-numbers { padding-top: 12px; padding-bottom: 12px; }
+  .hero-stamp { margin-bottom: 8px; }
+  /* T1 — finder bar: padding-top 4 + search input 9 + chip-groups 4 +
+     chip-group gaps 6 (3 rows above VERDICT) = 23 px; bar padding-bottom
+     16->12 and the other 2 group gaps save 8 more inside the bar. */
+  .finder-bar { padding: 12px 16px; }
+  #searchDeals { padding-top: 8px; padding-bottom: 8px; }
+  .chip-groups { margin-top: 12px; }
+  .chip-group { margin-bottom: 6px; }
+  /* T2 — D15 card only (#not-a-deal instance; grid cards untouched):
+     body padding 8 + kicker 4 + name 4 + discount 2 + rule 16 +
+     verdict 4 + reason 2 + stamp 8 = 48 px */
+  #not-a-deal .card-body { padding: 12px; }
+  #not-a-deal .card-kicker { margin-bottom: 4px; }
+  #not-a-deal .card-name { margin-bottom: 4px; }
+  #not-a-deal .card-discount { margin-top: 2px; }
+  #not-a-deal .receipt-rule { margin-top: 8px; margin-bottom: 8px; }
+  #not-a-deal .card-verdict { margin-bottom: 4px; }
+  #not-a-deal .verdict-reason { margin-top: 2px; }
+  #not-a-deal .card-stamp { margin-bottom: 8px; }
+  /* T2 — note + chart: note 8 + chart margin 8 + title 4 + title
+     line-height 8 (20 px x 1.6 -> 1.2, as h1/h2/h3 already use) +
+     subtitle 4 + row gaps 12 (6 x 2 px) = 44 px.
+     Chart rows keep min-height 44 px (buttons stay >=44 px). */
+  #not-a-deal .not-a-deal-note { margin-top: 8px; }
+  #not-a-deal .discount-chart { margin-top: 4px; }
+  #not-a-deal .chart-title { margin-bottom: 0; line-height: 1.2; }
+  #not-a-deal .chart-subtitle { margin-bottom: 4px; }
+  #not-a-deal .chart-row { margin-bottom: 0; }
+}
