@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>True Price — Black Friday deals, checked against their own history</title>
+<meta name="description" content="True Price: 20 Black Friday deals, every price checked 29 Nov 2026 against the price people actually paid. 11 TRUE DEAL, 1 deal we refuse to call a deal.">
+<link rel="stylesheet" href="./truePrice.css">
+</head>
+<body>
+<header class="site-header" id="top">
+  <p class="site-name">True Price</p>
+  <nav aria-label="Sections" id="siteNav">
+    <a href="#find">Find a deal</a>
+    <a href="#top-deals">Top deals</a>
+    <a href="#deals">All deals</a>
+    <a href="#not-a-deal">Not a deal</a>
+    <a href="#how">How we check</a>
+  </nav>
+  <button type="button" class="nav-menu" id="navMenu" aria-expanded="false" aria-controls="siteNav">Menu</button>
+</header>
+
+<main>
+  <section class="hero" id="hero" aria-label="What this site does">
+    <h1>True Price</h1>
+    <p class="hero-sub">Black Friday deals, checked against their own history.</p>
+    <p class="hero-message">Every deal on this page was checked tonight against the price people actually paid — so at a glance you know whether the discount is real or just a crossed-out number.</p>
+    <dl class="hero-numbers">
+      <div><dt>Deals checked</dt><dd><span class="hero-num">20</span> <span class="hero-unit">deals, 29 Nov 2026</span></dd></div>
+      <div><dt>Real deals</dt><dd><span class="hero-num">11</span> <span class="hero-unit">TRUE DEAL of 20</span></dd></div>
+      <div><dt>You would save</dt><dd><span class="hero-num">$3,943.02</span> <span class="hero-unit">vs usual prices</span></dd></div>
+    </dl>
+    <p class="hero-stamp">Price checked 29 Nov 2026 ~01:15 WIB · 7 categories · 4 stores</p>
+    <p class="hero-actions"><a class="btn-primary" href="#find">Find a deal</a> <a class="hero-reject" href="#not-a-deal">1 deal we refuse to call a deal →</a></p>
+  </section>
+
+  <div class="finder-scope">
+  <div class="finder-bar" id="find" aria-label="Deal finder controls">
+    <div class="search-row">
+      <div class="search-field">
+        <label for="searchDeals">Search products</label>
+        <input id="searchDeals" type="search" placeholder="Search products, e.g. OLED…" autocomplete="off">
+      </div>
+      <button type="button" class="btn-filter-toggle" id="filterToggle" aria-expanded="false" aria-controls="chipGroups">Filter</button>
+    </div>
+    <div class="chip-groups" id="chipGroups">
+      <div class="chip-group" role="group" aria-label="Category">
+        <span class="chip-group-label">Category</span>
+        <button type="button" class="chip chip-all" data-group="category" data-value="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-group="category" data-value="TV" aria-pressed="false">TV · 4</button>
+            <button type="button" class="chip" data-group="category" data-value="Audio" aria-pressed="false">Audio · 5</button>
+            <button type="button" class="chip" data-group="category" data-value="Laptop" aria-pressed="false">Laptop · 3</button>
+            <button type="button" class="chip" data-group="category" data-value="Tablet" aria-pressed="false">Tablet · 2</button>
+            <button type="button" class="chip" data-group="category" data-value="Gaming" aria-pressed="false">Gaming · 2</button>
+            <button type="button" class="chip" data-group="category" data-value="Wearable" aria-pressed="false">Wearable · 2</button>
+            <button type="button" class="chip" data-group="category" data-value="Kitchen" aria-pressed="false">Kitchen · 2</button>
+      </div>
+      <div class="chip-group" role="group" aria-label="Store">
+        <span class="chip-group-label">Store</span>
+        <button type="button" class="chip chip-all" data-group="store" data-value="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-group="store" data-value="Amazon" aria-pressed="false">Amazon · 10</button>
+            <button type="button" class="chip" data-group="store" data-value="Best Buy" aria-pressed="false">Best Buy · 6</button>
+            <button type="button" class="chip" data-group="store" data-value="Walmart" aria-pressed="false">Walmart · 3</button>
+            <button type="button" class="chip" data-group="store" data-value="Target" aria-pressed="false">Target · 1</button>
+      </div>
+      <div class="chip-group" role="group" aria-label="Discount">
+        <span class="chip-group-label">Discount</span>
+        <button type="button" class="chip chip-all" data-group="discount" data-value="all" aria-pressed="true">Any</button>
+          <button type="button" class="chip" data-group="discount" data-value="25" aria-pressed="false">≥25% off · 16</button>
+            <button type="button" class="chip" data-group="discount" data-value="40" aria-pressed="false">≥40% off · 9</button>
+            <button type="button" class="chip" data-group="discount" data-value="50" aria-pressed="false">≥50% off · 4</button>
+      </div>
+      <div class="chip-group" role="group" aria-label="Verdict">
+        <span class="chip-group-label">Verdict</span>
+        <button type="button" class="chip chip-all" data-group="verdict" data-value="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-group="verdict" data-value="TRUE DEAL" aria-pressed="false">TRUE DEAL · 11</button>
+            <button type="button" class="chip" data-group="verdict" data-value="SOLID" aria-pressed="false">SOLID · 8</button>
+            <button type="button" class="chip" data-group="verdict" data-value="ROUTINE" aria-pressed="false">ROUTINE · 1</button>
+            <button type="button" class="chip" data-group="verdict" data-value="PRICE TRAP" aria-pressed="false">PRICE TRAP · 0</button>
+      </div>
+      <p class="trap-note">PRICE TRAP · 0 — no deal in this round meets the trap bar (sale price above the 90-day street price). That is a finding, not a gap.</p>
+      <div class="chip-group sort-group" role="group" aria-label="Sort order">
+        <span class="chip-group-label">Sort</span>
+        <button type="button" class="chip chip-sort" data-sort="verdict-first" aria-pressed="true">TRUE DEAL first</button>
+        <button type="button" class="chip chip-sort" data-sort="discount" aria-pressed="false">Biggest discount</button>
+        <button type="button" class="chip chip-sort" data-sort="price" aria-pressed="false">Lowest price</button>
+      </div>
+    </div>
+    <p class="result-line"><span id="resultCount">Showing 20 of 20 deals</span><span id="savedCount" hidden> · <span id="savedCountNum">0</span> saved</span></p>
+    <button type="button" class="btn-reset" id="resetFilters" hidden>Reset filter ×</button>
+  </div>
+
+  <section class="finder" aria-label="Deal finder results">
+    <div class="empty-state" id="emptyState" hidden>
+      <h3 id="emptyTitle">No deals match</h3>
+      <p id="emptyHint">Try loosening the filters — drop the verdict filter, or search “TV”, “Sony”, “Garmin”.</p>
+      <button type="button" class="btn-primary" id="emptyReset">Reset filter</button>
+    </div>
+  </section>
+
+  <section class="spotlights" id="top-deals" aria-label="Top TRUE DEAL picks">
+    <h2>Top deals — the three we would buy first</h2>
+    <p class="section-intro">Three TRUE DEAL picks, checked tonight. Biggest saving, all-time low, record low.</p>
+    <div class="spotlight-grid">
+        <article class="receipt-card verdict-true receipt-spotlight" data-id="D01" data-category="TV" data-store="Best Buy" data-verdict="TRUE DEAL" data-discount="50" data-price="699.99" data-search="lg 55&quot; b6e oled ai 4k smart webos tv (2026) best buy tv sku 6680628">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">BEST BUY · TV</p>
+          <h3 class="card-name">LG 55&quot; B6E OLED AI 4K Smart webOS TV (2026)</h3>
+        <p class="card-spotlight-why">Biggest saving of all 20 deals — $700.00 off.</p>
+          <p class="card-price"><span class="currency">$</span>699.99 <s class="card-usual">$1,399.99</s></p>
+          <p class="card-discount">−50% · <span class="card-save">Save $700.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">Black Friday badge, save $700 — 50% off a 2026 OLED.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: bestbuy.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.bestbuy.com/product/lg-55-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026/JJ8VPZZ7PZ/sku/6680628" target="_blank" rel="noopener">View at Best Buy →</a>
+            <button type="button" class="btn-save" data-save="D01" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D01" data-detail-target="detail-D01-spotlight" aria-expanded="false" aria-controls="detail-D01-spotlight">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D01-spotlight" hidden>
+            <p class="card-detail-basis">Best Buy, read directly: 'Black Friday Deal' badge, Save $700 off a comp value of $1,399.99. A 50% cut on a 2026 OLED, not an old model.</p>
+            <p class="card-detail-facts">Usual price $1,399.99 · Sale price $699.99 · Save $700.00 (−50%) · SKU 6680628</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> bestbuy.com (product page, read directly)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-true receipt-spotlight" data-id="D05" data-category="Audio" data-store="Amazon" data-verdict="TRUE DEAL" data-discount="23" data-price="348.00" data-search="sony wh-1000xm6 wireless noise cancelling headphones amazon audio asin b0fbtysrq3">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · AUDIO</p>
+          <h3 class="card-name">Sony WH-1000XM6 Wireless Noise Cancelling Headphones</h3>
+        <p class="card-spotlight-why">All-time low, confirmed 27 Nov 2026.</p>
+          <p class="card-price"><span class="currency">$</span>348.00 <s class="card-usual">$449.99</s></p>
+          <p class="card-discount">−23% · <span class="card-save">Save $101.99</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">All-time low, confirmed 27 Nov 2026.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via CNN Underscored + Digital Trends (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0FBTYSRQ3" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D05" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D05" data-detail-target="detail-D05-spotlight" aria-expanded="false" aria-controls="detail-D05-spotlight">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D05-spotlight" hidden>
+            <p class="card-detail-basis">All-time low per CNN Underscored, 27 Nov 2026; $348 also at Best Buy/Sony. This year's flagship headphones at the lowest price ever recorded.</p>
+          <p class="card-caveat"><strong>Note:</strong> Usual-price anchor variance: several sources cite a $459.99 list (PCWorld, Gizmodo, 9to5Google, Digital Trends); $449.99 is used — the conservative figure (a 23% discount, not 24%).</p>
+            <p class="card-detail-facts">Usual price $449.99 · Sale price $348.00 · Save $101.99 (−23%) · ASIN B0FBTYSRQ3</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> CNN Underscored (27 Nov 2026, all-time low); Digital Trends ($348, all-time low; list $459.99); 9to5Google ($348, Reg. $460)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-true receipt-spotlight" data-id="D18" data-category="Wearable" data-store="Amazon" data-verdict="TRUE DEAL" data-discount="33" data-price="299.99" data-search="garmin forerunner 265 running smartwatch 46mm, black/powder gray amazon wearable 010-02810-00, asin b0bs1t9j4y">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · WEARABLE</p>
+          <h3 class="card-name">Garmin Forerunner 265 Running Smartwatch 46mm, Black/Powder Gray</h3>
+        <p class="card-spotlight-why">Record low — Garmin itself sells it at the same price.</p>
+          <p class="card-price"><span class="currency">$</span>299.99 <s class="card-usual">$449.99</s></p>
+          <p class="card-discount">−33% · <span class="card-save">Save $150.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">Record low — Garmin itself sells it at the same price.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via MacObserver + productbible (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0BS1T9J4Y" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D18" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D18" data-detail-target="detail-D18-spotlight" aria-expanded="false" aria-controls="detail-D18-spotlight">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D18-spotlight" hidden>
+            <p class="card-detail-basis">MacObserver, checked 28 Nov 2026: $299.99 at Amazon, seller Amazon.com, In Stock, Cyber Monday Deal badge; garmin.com itself sells it at the same price ($299.99 vs the regular $449.99) — a real $150 cut from both sides. Record low (feldren, techresearchonline, dansdeals). Repreturn: late-Oct price $440, so the real cut is ~$140 vs the street price, not only vs the list.</p>
+          <p class="card-caveat"><strong>Note:</strong> One tracker (techdeals.net) shows $295 as of 28 Nov 01:20 UTC — prices move; $299.99 is used because MacObserver + garmin.com confirmed it on 28 Nov.</p>
+            <p class="card-detail-facts">Usual price $449.99 · Sale price $299.99 · Save $150.00 (−33%) · 010-02810-00, ASIN B0BS1T9J4Y</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> MacObserver (checked 28 Nov 2026); productbible (checked 22 Nov 2026; garmin.com same); garminnews / gearculture / feldren (record low); repreturn (Oct baseline $440)</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="all-deals" id="deals" aria-label="All deals by category">
+    <h2>All deals — 20 checked, grouped by category</h2>
+    <p class="section-intro">Every card is a receipt: sale price, usual price struck through, saving, verdict with one line of evidence, and the check stamp. Click “Why this verdict” for the full evidence.</p>
+    <div class="deal-list" id="dealList">
+      <h3 class="deal-group-heading" data-group-heading="TV">TV · 4 deals</h3>
+        <article class="receipt-card verdict-true" data-id="D01" data-category="TV" data-store="Best Buy" data-verdict="TRUE DEAL" data-discount="50" data-price="699.99" data-search="lg 55&quot; b6e oled ai 4k smart webos tv (2026) best buy tv sku 6680628">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">BEST BUY · TV</p>
+          <h3 class="card-name">LG 55&quot; B6E OLED AI 4K Smart webOS TV (2026)</h3>
+          <p class="card-price"><span class="currency">$</span>699.99 <s class="card-usual">$1,399.99</s></p>
+          <p class="card-discount">−50% · <span class="card-save">Save $700.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">Black Friday badge, save $700 — 50% off a 2026 OLED.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: bestbuy.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.bestbuy.com/product/lg-55-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026/JJ8VPZZ7PZ/sku/6680628" target="_blank" rel="noopener">View at Best Buy →</a>
+            <button type="button" class="btn-save" data-save="D01" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D01" data-detail-target="detail-D01" aria-expanded="false" aria-controls="detail-D01">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D01" hidden>
+            <p class="card-detail-basis">Best Buy, read directly: 'Black Friday Deal' badge, Save $700 off a comp value of $1,399.99. A 50% cut on a 2026 OLED, not an old model.</p>
+            <p class="card-detail-facts">Usual price $1,399.99 · Sale price $699.99 · Save $700.00 (−50%) · SKU 6680628</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> bestbuy.com (product page, read directly)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-true" data-id="D03" data-category="TV" data-store="Walmart" data-verdict="TRUE DEAL" data-discount="44" data-price="178.00" data-search="vizio 58&quot; quantum 4k qled hdr smart tv (2026) walmart tv vqd58x-10">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">WALMART · TV</p>
+          <h3 class="card-name">VIZIO 58&quot; Quantum 4K QLED HDR Smart TV (2026)</h3>
+          <p class="card-price"><span class="currency">$</span>178.00 <s class="card-usual">$318.00</s></p>
+          <p class="card-discount">−44% · <span class="card-save">Save $140.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">Walmart $178 vs $318 usual — 44% off a 58-inch 4K TV.</span></p>
+          <p class="card-stock-note">Stock varies by location — check in store.</p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: walmart.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.walmart.com/ip/VIZIO-58-Class-Class-Quantum-4K-QLED-HDR-Limited-Edition-Smart-TV-NEW-2026-VQD58X-10/20218324109" target="_blank" rel="noopener">View at Walmart →</a>
+            <button type="button" class="btn-save" data-save="D03" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D03" data-detail-target="detail-D03" aria-expanded="false" aria-controls="detail-D03">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D03" hidden>
+            <p class="card-detail-basis">Walmart, read directly: current price $178, sold/shipped by Walmart.com. Usual price $318 from Slickdeals ('Walmart normally sells it for $318'). A 44% discount on a 58-inch 4K TV.</p>
+          <p class="card-caveat"><strong>Note:</strong> Availability varies by location: some crawls show OutOfStock, others InStock. The site must write 'check stock in store', not 'available'.</p>
+            <p class="card-detail-facts">Usual price $318.00 · Sale price $178.00 · Save $140.00 (−44%) · VQD58X-10</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> walmart.com (product page, read directly); Slickdeals (usual price $318)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-solid" data-id="D04" data-category="TV" data-store="Walmart" data-verdict="SOLID" data-discount="51" data-price="328.00" data-search="hisense 75&quot; h5r1 4k uhd hdr smart roku tv (2026) walmart tv 75h5r1">
+        <span class="verdict-strip verdict-solid" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">WALMART · TV</p>
+          <h3 class="card-name">Hisense 75&quot; H5R1 4K UHD HDR Smart Roku TV (2026)</h3>
+          <p class="card-price"><span class="currency">$</span>328.00 <s class="card-usual">$668.00</s></p>
+          <p class="card-discount">−51% · <span class="card-save">Save $340.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-solid">SOLID</strong> <span class="verdict-reason">$340 off a 75-inch TV — no history proves $668 was charged.</span></p>
+          <p class="card-stock-note">Only 1 left at last check — stock is thin.</p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: walmart.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.walmart.com/ip/Hisense-75-Class-H5R1-Series-4K-UHD-HDR-Smart-Roku-TV-75H5R1-2026-Model-Full-Array-LED-Dolby-Vision-AI-4K-Upscaler-Game-Mode-Plus-DTS-Virtual-X-Noise/20272208349" target="_blank" rel="noopener">View at Walmart →</a>
+            <button type="button" class="btn-save" data-save="D04" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D04" data-detail-target="detail-D04" aria-expanded="false" aria-controls="detail-D04">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D04" hidden>
+            <p class="card-detail-basis">Walmart, read directly: Now $328, was $668, Save $340, sold/shipped by Walmart.com, '1K+ bought since yesterday'. Held at SOLID (not TRUE DEAL) because this model only launched in Nov 2026: no price history proves $668 was ever actually charged.</p>
+          <p class="card-caveat"><strong>Note:</strong> Walmart showed 'Only 1 left' at the last crawl — stock is thin; the site must not claim stock is safe.</p>
+            <p class="card-detail-facts">Usual price $668.00 · Sale price $328.00 · Save $340.00 (−51%) · 75H5R1</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> walmart.com (product page, read directly); PopSci 12 Nov 2026; dealnews (verified 16 hours ago); Slickdeals</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-solid" data-id="D02" data-category="TV" data-store="Best Buy" data-verdict="SOLID" data-discount="25" data-price="299.99" data-search="samsung 65&quot; u8000h crystal uhd 4k smart tizen tv (2026) best buy tv un65u8000hfxza, sku 6670835">
+        <span class="verdict-strip verdict-solid" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">BEST BUY · TV</p>
+          <h3 class="card-name">Samsung 65&quot; U8000H Crystal UHD 4K Smart Tizen TV (2026)</h3>
+          <p class="card-price"><span class="currency">$</span>299.99 <s class="card-usual">$399.99</s></p>
+          <p class="card-discount">−25% · <span class="card-save">Save $100.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-solid">SOLID</strong> <span class="verdict-reason">Real $100 saving, but a modest 25% — not a record low.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: bestbuy.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.bestbuy.com/product/samsung-65-class-u8000h-series-crystal-uhd-4k-smart-tizen-tv-2026/JJGRF3QTGR/sku/6670835" target="_blank" rel="noopener">View at Best Buy →</a>
+            <button type="button" class="btn-save" data-save="D02" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D02" data-detail-target="detail-D02" aria-expanded="false" aria-controls="detail-D02">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D02" hidden>
+            <p class="card-detail-basis">Best Buy, read directly: Save $100. A real discount but a modest one (25%), not a record low.</p>
+            <p class="card-detail-facts">Usual price $399.99 · Sale price $299.99 · Save $100.00 (−25%) · UN65U8000HFXZA, SKU 6670835</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> bestbuy.com (product page, read directly)</p>
+          </div>
+        </div>
+      </article>
+      <h3 class="deal-group-heading" data-group-heading="Audio">Audio · 5 deals</h3>
+        <article class="receipt-card verdict-true" data-id="D07" data-category="Audio" data-store="Amazon" data-verdict="TRUE DEAL" data-discount="47" data-price="89.95" data-search="beats studio buds+ true wireless earbuds amazon audio asin b0c2w1klss">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · AUDIO</p>
+          <h3 class="card-name">Beats Studio Buds+ True Wireless Earbuds</h3>
+          <p class="card-price"><span class="currency">$</span>89.95 <s class="card-usual">$169.95</s></p>
+          <p class="card-discount">−47% · <span class="card-save">Save $80.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">New low: $89.95, down from $99.95 on 8 Nov.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via getfindsy + MacObserver (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0C2W1KLSS" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D07" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D07" data-detail-target="detail-D07" aria-expanded="false" aria-controls="detail-D07">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D07" hidden>
+            <p class="card-detail-basis">$89.95 checked 28 Nov 2026 (getfindsy); the previous price was $99.95 on 8 Nov — this is a new low, not a repeat of an old price.</p>
+            <p class="card-detail-facts">Usual price $169.95 · Sale price $89.95 · Save $80.00 (−47%) · ASIN B0C2W1KLSS</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> getfindsy (checked 28 Nov 2026); MacObserver ($89.95 vs $169.95); MacRumors ($89.95, 47% off)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-true" data-id="D08" data-category="Audio" data-store="Best Buy" data-verdict="TRUE DEAL" data-discount="40" data-price="179.99" data-search="sony wf-1000xm5 true wireless noise cancelling earbuds best buy audio sku 6546812, black">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">BEST BUY · AUDIO</p>
+          <h3 class="card-name">Sony WF-1000XM5 True Wireless Noise Cancelling Earbuds</h3>
+          <p class="card-price"><span class="currency">$</span>179.99 <s class="card-usual">$299.99</s></p>
+          <p class="card-discount">−40% · <span class="card-save">Save $120.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">Lowest recorded price — $179.99 vs $299.99 launch list.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: bestbuy.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.bestbuy.com/product/sony-wf-1000xm5-true-wireless-noise-cancelling-earbuds-black/J7XSRH53VJ/sku/6546812" target="_blank" rel="noopener">View at Best Buy →</a>
+            <button type="button" class="btn-save" data-save="D08" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D08" data-detail-target="detail-D08" aria-expanded="false" aria-controls="detail-D08">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D08" hidden>
+            <p class="card-detail-basis">Best Buy, read directly: Black Friday Deal badge, $179.99 vs $299.99 (Sony's launch list price). CNN: 'nearly half off, lowest recorded price'.</p>
+          <p class="card-caveat"><strong>Note:</strong> Best Buy shows a comp value of $328.00; the $299.99 used is Sony's launch list price (the conservative figure — a 40% discount vs 45% against the comp value).</p>
+            <p class="card-detail-facts">Usual price $299.99 · Sale price $179.99 · Save $120.00 (−40%) · SKU 6546812, Black</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> bestbuy.com (product page, read directly); CNN Underscored (lowest recorded price)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-true" data-id="D05" data-category="Audio" data-store="Amazon" data-verdict="TRUE DEAL" data-discount="23" data-price="348.00" data-search="sony wh-1000xm6 wireless noise cancelling headphones amazon audio asin b0fbtysrq3">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · AUDIO</p>
+          <h3 class="card-name">Sony WH-1000XM6 Wireless Noise Cancelling Headphones</h3>
+          <p class="card-price"><span class="currency">$</span>348.00 <s class="card-usual">$449.99</s></p>
+          <p class="card-discount">−23% · <span class="card-save">Save $101.99</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">All-time low, confirmed 27 Nov 2026.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via CNN Underscored + Digital Trends (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0FBTYSRQ3" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D05" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D05" data-detail-target="detail-D05" aria-expanded="false" aria-controls="detail-D05">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D05" hidden>
+            <p class="card-detail-basis">All-time low per CNN Underscored, 27 Nov 2026; $348 also at Best Buy/Sony. This year's flagship headphones at the lowest price ever recorded.</p>
+          <p class="card-caveat"><strong>Note:</strong> Usual-price anchor variance: several sources cite a $459.99 list (PCWorld, Gizmodo, 9to5Google, Digital Trends); $449.99 is used — the conservative figure (a 23% discount, not 24%).</p>
+            <p class="card-detail-facts">Usual price $449.99 · Sale price $348.00 · Save $101.99 (−23%) · ASIN B0FBTYSRQ3</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> CNN Underscored (27 Nov 2026, all-time low); Digital Trends ($348, all-time low; list $459.99); 9to5Google ($348, Reg. $460)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-solid" data-id="D09" data-category="Audio" data-store="Target" data-verdict="SOLID" data-discount="57" data-price="149.99" data-search="beats studio pro bluetooth wireless headphones (black) target audio target a-89401490, black">
+        <span class="verdict-strip verdict-solid" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">TARGET · AUDIO</p>
+          <h3 class="card-name">Beats Studio Pro Bluetooth Wireless Headphones (Black)</h3>
+          <p class="card-price"><span class="currency">$</span>149.99 <s class="card-usual">$349.99</s></p>
+          <p class="card-discount">−57% · <span class="card-save">Save $200.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-solid">SOLID</strong> <span class="verdict-reason">Matches BF 2025 low — but Pink $139.99 is $10 cheaper.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: target.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.target.com/p/beats-studio-pro-bluetooth-wireless-headphones-black/-/A-89401490" target="_blank" rel="noopener">View at Target →</a>
+            <button type="button" class="btn-save" data-save="D09" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D09" data-detail-target="detail-D09" aria-expanded="false" aria-controls="detail-D09">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D09" hidden>
+            <p class="card-detail-basis">Target, read directly (crawled 28 Nov 2026): $149.99, reg $349.99, save $200 (57% off), InStock. Matches the Black Friday 2025 low ($149.99) and sits $20 below the 90-day street price of $169.99 (cripsywire) — but it is not a new record: the Pink variant at Target is $139.99, and Beats itself already cut the list to $299.99 on 22 Sep 2026, so '57% off' overstates it vs the current list (vs the $299.99 list the discount is 50%). The $199 price from early Nov no longer applies — Target cut it again to $149.99.</p>
+            <p class="card-detail-facts">Usual price $349.99 · Sale price $149.99 · Save $200.00 (−57%) · Target A-89401490, Black</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> target.com (product page, crawled 28 Nov 2026); cripsywire (90-day street price $169.99); beastcompare (BF 2025 low $149.99; list cut to $299.99 on 22 Sep 2026); MacRumors 18 Nov 2026 ($199 at the time)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-solid" data-id="D06" data-category="Audio" data-store="Amazon" data-verdict="SOLID" data-discount="45" data-price="199.00" data-search="bose quietcomfort headphones (2nd gen) amazon audio asin b0gxw4l6tx, warna dewdrop mint">
+        <span class="verdict-strip verdict-solid" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · AUDIO</p>
+          <h3 class="card-name">Bose QuietComfort Headphones (2nd Gen)</h3>
+          <p class="card-price"><span class="currency">$</span>199.00 <s class="card-usual">$359.00</s></p>
+          <p class="card-discount">−45% · <span class="card-save">Save $160.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-solid">SOLID</strong> <span class="verdict-reason">$199 since 16 Nov — a standing sale, not a new Black Friday cut.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via DealsSpy / PopSci / MacRumors + thelowprice (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0GXW4L6TX" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D06" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D06" data-detail-target="detail-D06" aria-expanded="false" aria-controls="detail-D06">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D06" hidden>
+            <p class="card-detail-basis">List $359 confirmed by DealsSpy, PopSci, MacRumors. But $199 has applied since 16 Nov and was the most common price over 27 days (thelowprice) — this is a standing sale, not a new Black Friday cut. The discount vs list is real; the momentum is not.</p>
+            <p class="card-detail-facts">Usual price $359.00 · Sale price $199.00 · Save $160.00 (−45%) · ASIN B0GXW4L6TX, Dewdrop Mint</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> DealsSpy / PopSci / MacRumors (list $359); thelowprice (history: $199 since 16 Nov)</p>
+          </div>
+        </div>
+      </article>
+      <h3 class="deal-group-heading" data-group-heading="Laptop">Laptop · 3 deals</h3>
+        <article class="receipt-card verdict-true" data-id="D11" data-category="Laptop" data-store="Best Buy" data-verdict="TRUE DEAL" data-discount="30" data-price="1049.99" data-search="lenovo loq 15.6&quot; 2k gaming laptop, ryzen 7, rtx 5050, 16gb, 512gb best buy laptop 83va001pus, sku 6673556">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">BEST BUY · LAPTOP</p>
+          <h3 class="card-name">Lenovo LOQ 15.6&quot; 2K Gaming Laptop, Ryzen 7, RTX 5050, 16GB, 512GB</h3>
+          <p class="card-price"><span class="currency">$</span>1,049.99 <s class="card-usual">$1,499.99</s></p>
+          <p class="card-discount">−30% · <span class="card-save">Save $450.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">Save $450 on an RTX 5050 laptop — verified on Best Buy.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: bestbuy.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.bestbuy.com/product/lenovo-loq-15-6-2k-gaming-laptop-amd-ryzen-7-170-2025-16gb-memory-nvidia-geforce-rtx-5050-512gb-storage-eclipse-black/JJGH3K2C7T/sku/6673556" target="_blank" rel="noopener">View at Best Buy →</a>
+            <button type="button" class="btn-save" data-save="D11" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D11" data-detail-target="detail-D11" aria-expanded="false" aria-controls="detail-D11">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D11" hidden>
+            <p class="card-detail-basis">Best Buy, read directly: Save $450 off a comp value of $1,499.99. An RTX 5050 gaming laptop at $1,049.99 — a $450 cut verified on the store page.</p>
+            <p class="card-detail-facts">Usual price $1,499.99 · Sale price $1,049.99 · Save $450.00 (−30%) · 83VA001PUS, SKU 6673556</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> bestbuy.com (product page, read directly)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-true" data-id="D10" data-category="Laptop" data-store="Amazon" data-verdict="TRUE DEAL" data-discount="23" data-price="999.00" data-search="apple macbook air 13&quot; m5, 16gb, 512gb ssd (midnight) amazon laptop mdhe4ll/a, asin b0gr1jtfp8">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · LAPTOP</p>
+          <h3 class="card-name">Apple MacBook Air 13&quot; M5, 16GB, 512GB SSD (Midnight)</h3>
+          <p class="card-price"><span class="currency">$</span>999.00 <s class="card-usual">$1,299.00</s></p>
+          <p class="card-discount">−23% · <span class="card-save">Save $300.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">Post-hike low $999 — but $989.10 was seen 23 Nov.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via MacObserver + Slickdeals (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0GR1JTFP8" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D10" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D10" data-detail-target="detail-D10" aria-expanded="false" aria-controls="detail-D10">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D10" hidden>
+            <p class="card-detail-basis">MacObserver, checked 28 Nov 2026: $999 at Amazon, seller Amazon.com, In Stock, model MDHE4LL/A; $300 below Apple's $1,299 price and $200 below the $1,199 student price. The price fell in steps: $1,049 (23 Nov) then $999 (28 Nov). Honest caveat: Apple raised the price in June 2026 (launch $1,099 to $1,299) — $999 is still $100 below the original launch price. Slickdeals recorded $989.10 on 23 Nov for the same variant — prices move by day/colour.</p>
+          <p class="card-caveat"><strong>Note:</strong> ASIN B0GR1JTFP8 was taken from the MacObserver article's outlink URL (the link to the same product listing for the $999 MDHE4LL/A); a direct fetch of the Amazon page was refused (403), so the price rests on the 3 independent sources above, not a direct read of the Amazon page.</p>
+            <p class="card-detail-facts">Usual price $1,299.00 · Sale price $999.00 · Save $300.00 (−23%) · MDHE4LL/A, ASIN B0GR1JTFP8</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> MacObserver (checked 28 Nov 2026, seller Amazon.com); Slickdeals ($1,049 on 23 Nov; $989.10 recorded 23 Nov); AppleInsider price tracker ($999, update 28 Nov 2026 03:14 UTC)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-solid" data-id="D12" data-category="Laptop" data-store="Best Buy" data-verdict="SOLID" data-discount="44" data-price="449.99" data-search="hp omnibook 5 14&quot; 2k oled touchscreen laptop, intel core 5, 8gb, 256gb (starlit blue) best buy laptop 14-mh0013dx, sku 6690110">
+        <span class="verdict-strip verdict-solid" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">BEST BUY · LAPTOP</p>
+          <h3 class="card-name">HP OmniBook 5 14&quot; 2K OLED Touchscreen Laptop, Intel Core 5, 8GB, 256GB (Starlit Blue)</h3>
+          <p class="card-price"><span class="currency">$</span>449.99 <s class="card-usual">$799.99</s></p>
+          <p class="card-discount">−44% · <span class="card-save">Save $350.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-solid">SOLID</strong> <span class="verdict-reason">Save $350, usual price verified — but thin price history.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: bestbuy.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.bestbuy.com/product/hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-2026-8gb-memory-256gb-storage-starlit-blue/J3KSW748W6/sku/6690110" target="_blank" rel="noopener">View at Best Buy →</a>
+            <button type="button" class="btn-save" data-save="D12" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D12" data-detail-target="detail-D12" aria-expanded="false" aria-controls="detail-D12">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D12" hidden>
+            <p class="card-detail-basis">Sale price $449.99 + usual price $799.99 verified directly on the Best Buy page (Save $350, Comp. Value $799.99 — W1's critic). Verdict held at SOLID because this new model's price history is still thin; the site must state the source of the usual price.</p>
+          <p class="card-caveat"><strong>Note:</strong> Usual price $799.99 verified on the Best Buy page (Save $350 / Comp. Value $799.99) by W1's critic — KEEP D12, verdict stays SOLID (this new model's price history is still thin).</p>
+            <p class="card-detail-facts">Usual price $799.99 · Sale price $449.99 · Save $350.00 (−44%) · 14-mh0013dx, SKU 6690110</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> bestbuy.com (sale price $449.99 + Save $350 + Comp. Value $799.99, read directly — W1's critic, crawled 29 Nov 01:17 WIB); TradingView/Benzinga (usual price $799.99, 'down $350')</p>
+          </div>
+        </div>
+      </article>
+      <h3 class="deal-group-heading" data-group-heading="Tablet">Tablet · 2 deals</h3>
+        <article class="receipt-card verdict-solid" data-id="D14" data-category="Tablet" data-store="Amazon" data-verdict="SOLID" data-discount="30" data-price="699.99" data-search="samsung galaxy tab s11 128gb wi-fi amazon tablet asin b0fgktlfgd">
+        <span class="verdict-strip verdict-solid" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · TABLET</p>
+          <h3 class="card-name">Samsung Galaxy Tab S11 128GB Wi-Fi</h3>
+          <p class="card-price"><span class="currency">$</span>699.99 <s class="card-usual">$999.99</s></p>
+          <p class="card-discount">−30% · <span class="card-save">Save $300.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-solid">SOLID</strong> <span class="verdict-reason">Only $100 below launch — same price ran in early fall.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via dealmania + dealectric (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0FGKTLFGD" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D14" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D14" data-detail-target="detail-D14" aria-expanded="false" aria-controls="detail-D14">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D14" hidden>
+            <p class="card-detail-basis">Confirmed by dealmania (updated 28 Nov 2026), dealectric (27 Nov 2026), 9to5Google. Honest caveat: the Tab S11 launched at $799.99; Samsung raised the list to $999.99 in April 2026, so $699.99 is only $100 below the launch price — and this price already ran in early fall (beastcompare, checked 28 Nov 2026). '30% off' is true vs today's list, misleading vs the launch price.</p>
+            <p class="card-detail-facts">Usual price $999.99 · Sale price $699.99 · Save $300.00 (−30%) · ASIN B0FGKTLFGD</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> dealmania (28 Nov 2026); dealectric (27 Nov 2026); 9to5Google; beastcompare (same price in early fall)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-solid" data-id="D13" data-category="Tablet" data-store="Amazon" data-verdict="SOLID" data-discount="16" data-price="379.00" data-search="apple ipad 11&quot; a16, 128gb wi-fi (blue) amazon tablet md4a4ll/a, asin b0dz75tn5f">
+        <span class="verdict-strip verdict-solid" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · TABLET</p>
+          <h3 class="card-name">Apple iPad 11&quot; A16, 128GB Wi-Fi (Blue)</h3>
+          <p class="card-price"><span class="currency">$</span>379.00 <s class="card-usual">$449.00</s></p>
+          <p class="card-discount">−16% · <span class="card-save">Save $70.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-solid">SOLID</strong> <span class="verdict-reason">Lowest post-hike price — but $279 last Black Friday.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via MacRumors + Slickdeals (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0DZ75TN5F" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D13" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D13" data-detail-target="detail-D13" aria-expanded="false" aria-controls="detail-D13">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D13" hidden>
+            <p class="card-detail-basis">MacRumors: lowest post-hike price; Slickdeals: Blue/Silver $379 at Amazon; TweakTown, 27 Nov 2026: $379 for Blue and Silver. But the honest context: $279 last Black Friday, before Apple raised the price in June 2026 ($349 to $449). A real discount vs today's price, not an all-time record.</p>
+            <p class="card-detail-facts">Usual price $449.00 · Sale price $379.00 · Save $70.00 (−16%) · MD4A4LL/A, ASIN B0DZ75TN5F</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> MacRumors (lowest post-hike price); Slickdeals ($379 Blue/Silver); TweakTown 27 Nov 2026; SanePrice ($379 per 27 Nov 2026 12:32 AM PST)</p>
+          </div>
+        </div>
+      </article>
+      <h3 class="deal-group-heading" data-group-heading="Gaming">Gaming · 2 deals</h3>
+        <article class="receipt-card verdict-true" data-id="D16" data-category="Gaming" data-store="Amazon" data-verdict="TRUE DEAL" data-discount="28" data-price="54.00" data-search="playstation dualsense wireless controller (white) amazon gaming cfi-zct1w, asin b0cqkls4rp">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · GAMING</p>
+          <h3 class="card-name">PlayStation DualSense Wireless Controller (White)</h3>
+          <p class="card-price"><span class="currency">$</span>54.00 <s class="card-usual">$74.99</s></p>
+          <p class="card-discount">−28% · <span class="card-save">Save $20.99</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">All-time low on Amazon — below the $72 90-day average.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via dealnews + elite.deals (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0CQKLS4RP" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D16" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D16" data-detail-target="detail-D16" aria-expanded="false" aria-controls="detail-D16">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D16" hidden>
+            <p class="card-detail-basis">All-time low on Amazon per dealnews; below the $72 90-day average; checked 28 Nov 2026 at 03:42 and 07:45 AM PST (elite.deals). White $54, Midnight Black $54.99 (talospc, 28 Nov 2026).</p>
+            <p class="card-detail-facts">Usual price $74.99 · Sale price $54.00 · Save $20.99 (−28%) · CFI-ZCT1W, ASIN B0CQKLS4RP</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> dealnews (all-time low Amazon); elite.deals (checked 28 Nov 2026, 2x); talospc ($54.99 Midnight Black, 28 Nov 2026)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-routine" data-id="D15" data-category="Gaming" data-store="Best Buy" data-verdict="ROUTINE" data-discount="9" data-price="499.99" data-search="nintendo switch 2 + mario kart world bundle (256gb, + 3 bln switch online) best buy gaming sku 6689812">
+        <span class="verdict-strip verdict-routine" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">BEST BUY · GAMING</p>
+          <h3 class="card-name">Nintendo Switch 2 + Mario Kart World Bundle (256GB, + 3 bln Switch Online)</h3>
+          <p class="card-price"><span class="currency">$</span>499.99 <s class="card-usual">$549.99</s></p>
+          <p class="card-discount">−9% · <span class="card-save">Save $50.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-routine">ROUTINE</strong> <span class="verdict-reason">Only undoes the 1 Sep price hike — back to launch price.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: bestbuy.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.bestbuy.com/product/switch-2-mario-kart-world-bundle/J7GSL57WWG/sku/6689812" target="_blank" rel="noopener">View at Best Buy →</a>
+            <button type="button" class="btn-save" data-save="D15" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D15" data-detail-target="detail-D15" aria-expanded="false" aria-controls="detail-D15">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D15" hidden>
+            <p class="card-detail-basis">Best Buy, read directly: $499.99, 'Black Friday Deal! Save $50 from 11/22-12/5', InStock, SKU 6689812. But $499.99 is the console-only price AFTER Nintendo raised the price on 1 Sep 2026 ($449.99 to $499.99) — this bundle only restores launch math ($449.99 console + game), not a real cut. CNN: 'This $50 discount effectively negates the system's recent price bump, bringing this bundle back to its launch price.' This deal is deliberately kept as a ROUTINE example: an honest site has to be brave enough to say 'this is not a deal'.</p>
+          <p class="card-caveat"><strong>Note:</strong> Amazon ASIN is ambiguous (two candidates, B0F5TD7BK7 vs B0HGHB3V16, for what looks like the same bundle) — Best Buy was deliberately chosen because its listing is unambiguous and verified directly.</p>
+            <p class="card-detail-facts">Usual price $549.99 · Sale price $499.99 · Save $50.00 (−9%) · SKU 6689812</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> bestbuy.com (product page, read directly); CNN Underscored ('negates the recent price bump'); Polygon (22 Nov–5 Dec 2026); XDA / TweakTown ($499.99 at Amazon, Best Buy, Walmart)</p>
+          </div>
+        </div>
+      </article>
+      <h3 class="deal-group-heading" data-group-heading="Wearable">Wearable · 2 deals</h3>
+        <article class="receipt-card verdict-true" data-id="D18" data-category="Wearable" data-store="Amazon" data-verdict="TRUE DEAL" data-discount="33" data-price="299.99" data-search="garmin forerunner 265 running smartwatch 46mm, black/powder gray amazon wearable 010-02810-00, asin b0bs1t9j4y">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · WEARABLE</p>
+          <h3 class="card-name">Garmin Forerunner 265 Running Smartwatch 46mm, Black/Powder Gray</h3>
+          <p class="card-price"><span class="currency">$</span>299.99 <s class="card-usual">$449.99</s></p>
+          <p class="card-discount">−33% · <span class="card-save">Save $150.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">Record low — Garmin itself sells it at the same price.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via MacObserver + productbible (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0BS1T9J4Y" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D18" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D18" data-detail-target="detail-D18" aria-expanded="false" aria-controls="detail-D18">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D18" hidden>
+            <p class="card-detail-basis">MacObserver, checked 28 Nov 2026: $299.99 at Amazon, seller Amazon.com, In Stock, Cyber Monday Deal badge; garmin.com itself sells it at the same price ($299.99 vs the regular $449.99) — a real $150 cut from both sides. Record low (feldren, techresearchonline, dansdeals). Repreturn: late-Oct price $440, so the real cut is ~$140 vs the street price, not only vs the list.</p>
+          <p class="card-caveat"><strong>Note:</strong> One tracker (techdeals.net) shows $295 as of 28 Nov 01:20 UTC — prices move; $299.99 is used because MacObserver + garmin.com confirmed it on 28 Nov.</p>
+            <p class="card-detail-facts">Usual price $449.99 · Sale price $299.99 · Save $150.00 (−33%) · 010-02810-00, ASIN B0BS1T9J4Y</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> MacObserver (checked 28 Nov 2026); productbible (checked 22 Nov 2026; garmin.com same); garminnews / gearculture / feldren (record low); repreturn (Oct baseline $440)</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-true" data-id="D17" data-category="Wearable" data-store="Amazon" data-verdict="TRUE DEAL" data-discount="25" data-price="299.00" data-search="apple watch series 12 gps 42mm, light gold aluminum, sand sport band s/m amazon wearable mjed4ls/a, asin b0hj9zxcsd">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · WEARABLE</p>
+          <h3 class="card-name">Apple Watch Series 12 GPS 42mm, Light Gold Aluminum, Sand Sport Band S/M</h3>
+          <p class="card-price"><span class="currency">$</span>299.00 <s class="card-usual">$399.00</s></p>
+          <p class="card-discount">−25% · <span class="card-save">Save $100.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">$100 cash off beats Apple's $50 gift-card promo.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via MacObserver + MacRumors (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0HJ9ZXCSD" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D17" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D17" data-detail-target="detail-D17" aria-expanded="false" aria-controls="detail-D17">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D17" hidden>
+            <p class="card-detail-basis">MacObserver, checked 25 Nov 2026: $299 at Amazon, seller Amazon.com, In Stock, Black Friday Deal label, Light Gold/Sand S/M variant. MacRumors + AppleInsider + Kotaku (26 Nov) confirm $299. Better than Apple's own promo ($399 + $50 gift card, 27–30 Nov) — $100 cash off beats a $50 store credit.</p>
+          <p class="card-caveat"><strong>Note:</strong> Price varies by variant/time: Slickdeals recorded $329 for the same variant in a 14 Nov thread; $299 is the price of the Light Gold S/M variant on 25–26 Nov.</p>
+            <p class="card-detail-facts">Usual price $399.00 · Sale price $299.00 · Save $100.00 (−25%) · MJED4LS/A, ASIN B0HJ9ZXCSD</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> MacObserver (checked 25 Nov 2026, seller Amazon.com); MacRumors; AppleInsider; Kotaku (26 Nov 2026)</p>
+          </div>
+        </div>
+      </article>
+      <h3 class="deal-group-heading" data-group-heading="Kitchen">Kitchen · 2 deals</h3>
+        <article class="receipt-card verdict-true" data-id="D20" data-category="Kitchen" data-store="Walmart" data-verdict="TRUE DEAL" data-discount="50" data-price="59.00" data-search="nespresso vertuo pop coffee and espresso maker by de'longhi (liquorice black) walmart kitchen env90b, walmart item 2258193826">
+        <span class="verdict-strip verdict-true" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">WALMART · KITCHEN</p>
+          <h3 class="card-name">Nespresso Vertuo Pop Coffee and Espresso Maker by De'Longhi (Liquorice Black)</h3>
+          <p class="card-price"><span class="currency">$</span>59.00 <s class="card-usual">$119.00</s></p>
+          <p class="card-discount">−50% · <span class="card-save">Save $60.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-true">TRUE DEAL</strong> <span class="verdict-reason">Half of MSRP $119, with a Black Friday badge.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: walmart.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.walmart.com/ip/Nespresso-Vertuo-Pop-by-De-Longhi-Coffee-and-Espresso-Maker-with-Coffee-Tasting-Set-Black/2258193826" target="_blank" rel="noopener">View at Walmart →</a>
+            <button type="button" class="btn-save" data-save="D20" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D20" data-detail-target="detail-D20" aria-expanded="false" aria-controls="detail-D20">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D20" hidden>
+            <p class="card-detail-basis">Walmart, read directly: Now $59.00, was $119.00, Save $60, Black Friday Deal badge, heavily bought ('bought since yesterday' moved between crawls: 5K+ then 2K+), sold/shipped by Walmart.com. Half the MSRP, official badge.</p>
+          <p class="card-caveat"><strong>Note:</strong> One Walmart crawl briefly showed 'was $94.97' (not $119) — Walmart's struck-through price varies between crawls. The usual price used, $119, is the MSRP/product price; its variance is noted in data.md. The Tasting Table quote discusses the Vertuo Pop+ variant, not the Pop ENV90B — not used as a price source.</p>
+            <p class="card-detail-facts">Usual price $119.00 · Sale price $59.00 · Save $60.00 (−50%) · ENV90B, Walmart item 2258193826</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> walmart.com (product page, read directly, several crawls); dealnews ($59, was $119); TechRadar</p>
+          </div>
+        </div>
+      </article>
+        <article class="receipt-card verdict-solid" data-id="D19" data-category="Kitchen" data-store="Amazon" data-verdict="SOLID" data-discount="30" data-price="349.95" data-search="kitchenaid artisan series 5-qt tilt-head stand mixer ksm150ps (milkshake) amazon kitchen ksm150psmh, asin b0769zqwh7">
+        <span class="verdict-strip verdict-solid" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">AMAZON · KITCHEN</p>
+          <h3 class="card-name">KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer KSM150PS (Milkshake)</h3>
+          <p class="card-price"><span class="currency">$</span>349.95 <s class="card-usual">$499.99</s></p>
+          <p class="card-discount">−30% · <span class="card-save">Save $150.04</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-solid">SOLID</strong> <span class="verdict-reason">Lowest in 3 months, $78 below the $427.95 average.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · via PopSci + productbible (27–28 Nov)</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.amazon.com/dp/B0769ZQWH7" target="_blank" rel="noopener">View at Amazon →</a>
+            <button type="button" class="btn-save" data-save="D19" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D19" data-detail-target="detail-D19" aria-expanded="false" aria-controls="detail-D19">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D19" hidden>
+            <p class="card-detail-basis">PopSci + productbible (24 Nov 2026): $349.95 vs a $499.99 list. Beastcompare (Keepa): lowest in 3 months, $78 below the 3-month average of $427.95; this price has applied since ~22 Oct. Not an all-time low (lowest $259, Dec 2019) and the street price is genuinely ~$350 — the discount vs list is real, but $349.95 is not a surprising price.</p>
+            <p class="card-detail-facts">Usual price $499.99 · Sale price $349.95 · Save $150.04 (−30%) · KSM150PSMH, ASIN B0769ZQWH7</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> PopSci; productbible (24 Nov 2026); beastcompare/Keepa (3-month low, average $427.95); the-gadgeteer ($349 Juniper/Milkshake)</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  </div>
+
+  <section class="not-a-deal" id="not-a-deal" aria-label="The deal we refuse to call a deal">
+    <h2>Not a deal — the one we refuse to call a deal</h2>
+    <p class="section-intro">An honest deal finder has to say no sometimes. This bundle is the proof.</p>
+    <div class="not-a-deal-card">
+      <article class="receipt-card verdict-routine" data-id="D15" data-category="Gaming" data-store="Best Buy" data-verdict="ROUTINE" data-discount="9" data-price="499.99" data-search="nintendo switch 2 + mario kart world bundle (256gb, + 3 bln switch online) best buy gaming sku 6689812">
+        <span class="verdict-strip verdict-routine" aria-hidden="true"></span>
+        <div class="card-body">
+          <p class="card-kicker">BEST BUY · GAMING</p>
+          <h3 class="card-name">Nintendo Switch 2 + Mario Kart World Bundle (256GB, + 3 bln Switch Online)</h3>
+          <p class="card-price"><span class="currency">$</span>499.99 <s class="card-usual">$549.99</s></p>
+          <p class="card-discount">−9% · <span class="card-save">Save $50.00</span></p>
+          <hr class="receipt-rule">
+          <p class="card-verdict"><strong class="verdict-label verdict-routine">ROUTINE</strong> <span class="verdict-reason">Only undoes the 1 Sep price hike — back to launch price.</span></p>
+          <p class="card-stamp">Checked 29 Nov ~01:15 WIB · source: bestbuy.com</p>
+          <div class="card-actions">
+            <a class="btn-store" href="https://www.bestbuy.com/product/switch-2-mario-kart-world-bundle/J7GSL57WWG/sku/6689812" target="_blank" rel="noopener">View at Best Buy →</a>
+            <button type="button" class="btn-save" data-save="D15" aria-pressed="false">Save</button>
+            <button type="button" class="btn-detail" data-detail="D15" data-detail-target="detail-D15-notdeal" aria-expanded="false" aria-controls="detail-D15-notdeal">Why this verdict</button>
+          </div>
+          <div class="card-detail" id="detail-D15-notdeal" hidden>
+            <p class="card-detail-basis">Best Buy, read directly: $499.99, 'Black Friday Deal! Save $50 from 11/22-12/5', InStock, SKU 6689812. But $499.99 is the console-only price AFTER Nintendo raised the price on 1 Sep 2026 ($449.99 to $499.99) — this bundle only restores launch math ($449.99 console + game), not a real cut. CNN: 'This $50 discount effectively negates the system's recent price bump, bringing this bundle back to its launch price.' This deal is deliberately kept as a ROUTINE example: an honest site has to be brave enough to say 'this is not a deal'.</p>
+          <p class="card-caveat"><strong>Note:</strong> Amazon ASIN is ambiguous (two candidates, B0F5TD7BK7 vs B0HGHB3V16, for what looks like the same bundle) — Best Buy was deliberately chosen because its listing is unambiguous and verified directly.</p>
+            <p class="card-detail-facts">Usual price $549.99 · Sale price $499.99 · Save $50.00 (−9%) · SKU 6689812</p>
+            <p class="card-detail-sources"><strong>Sources:</strong> bestbuy.com (product page, read directly); CNN Underscored ('negates the recent price bump'); Polygon (22 Nov–5 Dec 2026); XDA / TweakTown ($499.99 at Amazon, Best Buy, Walmart)</p>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="not-a-deal-note"><strong>PS5 / Xbox: no official discount in 2026.</strong> Sony raised prices in April, Microsoft in August. This site does not invent a deal for a console that has none.</p>
+    <figure class="discount-chart" aria-label="Average discount by category">
+        <figcaption class="chart-title">TV and Audio cut deepest — Gaming barely moves.</figcaption>
+        <p class="chart-subtitle">Average discount per category, from all 20 deals. Click a bar to see only that category.</p>
+          <div class="chart-row">
+            <button type="button" class="chart-bar" data-category="TV" aria-label="Show only TV deals — average discount 42.5%, $1,280.00 saved">
+              <span class="chart-name">TV</span>
+              <span class="chart-track"><span class="chart-fill chart-fill-top" style="width: 70.8%"></span></span>
+              <span class="chart-value">42.5% · $1,280.00 saved</span>
+            </button>
+          </div>
+          <div class="chart-row">
+            <button type="button" class="chart-bar" data-category="Audio" aria-label="Show only Audio deals — average discount 42.4%, $661.99 saved">
+              <span class="chart-name">Audio</span>
+              <span class="chart-track"><span class="chart-fill" style="width: 70.7%"></span></span>
+              <span class="chart-value">42.4% · $661.99 saved</span>
+            </button>
+          </div>
+          <div class="chart-row">
+            <button type="button" class="chart-bar" data-category="Kitchen" aria-label="Show only Kitchen deals — average discount 40.0%, $210.04 saved">
+              <span class="chart-name">Kitchen</span>
+              <span class="chart-track"><span class="chart-fill" style="width: 66.7%"></span></span>
+              <span class="chart-value">40.0% · $210.04 saved</span>
+            </button>
+          </div>
+          <div class="chart-row">
+            <button type="button" class="chart-bar" data-category="Laptop" aria-label="Show only Laptop deals — average discount 32.3%, $1,100.00 saved">
+              <span class="chart-name">Laptop</span>
+              <span class="chart-track"><span class="chart-fill" style="width: 53.8%"></span></span>
+              <span class="chart-value">32.3% · $1,100.00 saved</span>
+            </button>
+          </div>
+          <div class="chart-row">
+            <button type="button" class="chart-bar" data-category="Wearable" aria-label="Show only Wearable deals — average discount 29.0%, $250.00 saved">
+              <span class="chart-name">Wearable</span>
+              <span class="chart-track"><span class="chart-fill" style="width: 48.3%"></span></span>
+              <span class="chart-value">29.0% · $250.00 saved</span>
+            </button>
+          </div>
+          <div class="chart-row">
+            <button type="button" class="chart-bar" data-category="Tablet" aria-label="Show only Tablet deals — average discount 23.0%, $370.00 saved">
+              <span class="chart-name">Tablet</span>
+              <span class="chart-track"><span class="chart-fill" style="width: 38.3%"></span></span>
+              <span class="chart-value">23.0% · $370.00 saved</span>
+            </button>
+          </div>
+          <div class="chart-row">
+            <button type="button" class="chart-bar" data-category="Gaming" aria-label="Show only Gaming deals — average discount 18.5%, $70.99 saved">
+              <span class="chart-name">Gaming</span>
+              <span class="chart-track"><span class="chart-fill" style="width: 30.8%"></span></span>
+              <span class="chart-value">18.5% · $70.99 saved</span>
+            </button>
+          </div>
+        <p class="chart-axis">0% — — — — — — — — — — 60% average discount</p>
+        <p class="chart-note">Gaming includes the Switch 2 bundle ROUTINE (9%) — without that bundle, the Gaming average is 28%.</p>
+        <p class="chart-source">Source: data-20.json, 20 deals, checked 29 Nov 2026 ~01:15 WIB. Average = mean discount % of deals in the category. This chart always uses all 20 deals, not the current filter.</p>
+      </figure>
+  </section>
+
+  <section class="how" id="how" aria-label="How we check">
+    <h2>How we check</h2>
+    <ol class="method-steps">
+      <li><strong>Check the sale price.</strong> Read the store page directly. Amazon blocks bot reads (403), so every Amazon price rests on 2+ independent sources, never on one article.</li>
+      <li><strong>Check the usual price.</strong> The list price must be one the store actually charged — not a number raised yesterday and crossed out today.</li>
+      <li><strong>Check the price history.</strong> All-time low, 90-day low, or a price that already ran for weeks. The 2026 list hikes below are written on the card, not hidden.</li>
+      <li><strong>Give a verdict with a reason.</strong> TRUE DEAL, SOLID, ROUTINE, or PRICE TRAP — one line of evidence each, plus the check stamp with the source.</li>
+    </ol>
+    <h3>Price hikes in 2026 — read before you trust a “% off”</h3>
+    <ul class="hikes">
+      <li><strong>Apple, June 2026:</strong> MacBook Air M5 launch $1,099 → $1,299; iPad 11&quot; $349 → $449. The $999 MacBook is $100 below the original launch price; the $379 iPad is the lowest post-hike price, not the record — $279 last Black Friday.</li>
+      <li><strong>Samsung, April 2026:</strong> Galaxy Tab S11 list $799.99 → $999.99. At $699.99 it is only $100 below launch, and the same price ran in early fall.</li>
+      <li><strong>Nintendo, 1 Sep 2026:</strong> Switch 2 $449.99 → $499.99. The $499.99 bundle only returns launch math — console plus game at the old prices.</li>
+      <li><strong>Beats, 22 Sep 2026:</strong> Studio Pro list $349.99 → $299.99. “57% off” at Target is true vs the old list; vs the current list it is 50%.</li>
+    </ul>
+    <h3>How to read a verdict</h3>
+    <dl class="verdict-legend">
+      <div><dt><span class="verdict-label verdict-true">TRUE DEAL</span></dt><dd>Real discount AND at or near the all-time low or 90-day low, with the usual price verified.</dd></div>
+      <div><dt><span class="verdict-label verdict-solid">SOLID</span></dt><dd>Real discount vs a real list price — but seen before, a moderate %, or a thin price history.</dd></div>
+      <div><dt><span class="verdict-label verdict-routine">ROUTINE</span></dt><dd>Small %, or a price that only rolls back a hike. Not a deal worth rushing for.</dd></div>
+      <div><dt><span class="verdict-label verdict-trap">PRICE TRAP</span></dt><dd>Sale price above the 90-day street price — an advertised “discount” dearer than the real usual price. No deal in this round meets this bar.</dd></div>
+    </dl>
+    <p class="limits"><strong>Limits, honestly:</strong> Amazon prices come from 2+ independent sources, not a direct read of amazon.com. Prices move daily — check the store link for the current price. No star ratings are shown (none were verified). No store product photos are used (copying store assets).</p>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <h2>Sources</h2>
+  <p>Store pages read directly: Best Buy, Walmart, Target. Amazon prices via 2+ independent sources each (CNN Underscored, MacRumors, MacObserver, AppleInsider, Slickdeals, dealnews, 9to5Mac, 9to5Google, PopSci, Keepa / beastcompare, and others — the full source list is on every card).</p>
+  <p>Price checked 29 Nov 2026 ~01:15 WIB · 20 deals · 7 categories · 4 stores · 11 TRUE DEAL · 1 ROUTINE · 0 PRICE TRAP</p>
+  <p>Prices can change — check the store link for the current price. True Price is an independent check, not affiliated with any store named here.</p>
+  <p><a href="#top">Back to top ↑</a></p>
+</footer>
+
+<script src="./filterDeals.js"></script>
+<script src="./saveDeal.js"></script>
+<script src="./exploreDiscountChart.js"></script>
+<script src="./toggleSiteMenu.js"></script>
+</body>
+</html>

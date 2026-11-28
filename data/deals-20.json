@@ -1,0 +1,416 @@
+{
+ "deals": [
+  {
+   "category": "TV",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 50,
+   "id": "D01",
+   "model": "SKU 6680628",
+   "product": "LG 55\" B6E OLED AI 4K Smart webOS TV (2026)",
+   "salePrice": 699.99,
+   "sources": [
+    "bestbuy.com (halaman produk, dibaca langsung)"
+   ],
+   "store": "Best Buy",
+   "storeUrl": "https://www.bestbuy.com/product/lg-55-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026/JJ8VPZZ7PZ/sku/6680628",
+   "usualPrice": 1399.99,
+   "verdict": "TRUE DEAL",
+   "verdictBasis": "Best Buy langsung: badge 'Black Friday Deal', Save $700 dari comp value $1,399.99. Potongan 50% pada OLED 2026, bukan model lama."
+  },
+  {
+   "category": "TV",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 25,
+   "id": "D02",
+   "model": "UN65U8000HFXZA, SKU 6670835",
+   "product": "Samsung 65\" U8000H Crystal UHD 4K Smart Tizen TV (2026)",
+   "salePrice": 299.99,
+   "sources": [
+    "bestbuy.com (halaman produk, dibaca langsung)"
+   ],
+   "store": "Best Buy",
+   "storeUrl": "https://www.bestbuy.com/product/samsung-65-class-u8000h-series-crystal-uhd-4k-smart-tizen-tv-2026/JJGRF3QTGR/sku/6670835",
+   "usualPrice": 399.99,
+   "verdict": "SOLID",
+   "verdictBasis": "Best Buy langsung: Save $100. Diskon nyata tapi moderat (25%), bukan rekor terendah."
+  },
+  {
+   "category": "TV",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 44,
+   "id": "D03",
+   "model": "VQD58X-10",
+   "notes": "Ketersediaan bervariasi per lokasi: beberapa crawl menunjukkan OutOfStock, lainnya InStock. Situs wajib menulis 'cek stok di toko' bukan 'tersedia'.",
+   "product": "VIZIO 58\" Quantum 4K QLED HDR Smart TV (2026)",
+   "salePrice": 178.0,
+   "sources": [
+    "walmart.com (halaman produk, dibaca langsung)",
+    "Slickdeals (harga biasa $318)"
+   ],
+   "store": "Walmart",
+   "storeUrl": "https://www.walmart.com/ip/VIZIO-58-Class-Class-Quantum-4K-QLED-HDR-Limited-Edition-Smart-TV-NEW-2026-VQD58X-10/20218324109",
+   "usualPrice": 318.0,
+   "verdict": "TRUE DEAL",
+   "verdictBasis": "Walmart langsung: current price $178, dijual/dikirim Walmart.com. Harga biasa $318 dari Slickdeals ('Walmart normally sells it for $318'). Diskon 44% pada TV 58 inci 4K."
+  },
+  {
+   "category": "TV",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 51,
+   "id": "D04",
+   "model": "75H5R1",
+   "notes": "Walmart menampilkan 'Only 1 left' saat crawl terakhir — stok menipis, situs jangan klaim stok aman.",
+   "product": "Hisense 75\" H5R1 4K UHD HDR Smart Roku TV (2026)",
+   "salePrice": 328.0,
+   "sources": [
+    "walmart.com (halaman produk, dibaca langsung)",
+    "PopSci 12 Nov 2026",
+    "dealnews (verifikasi 16 jam lalu)",
+    "Slickdeals"
+   ],
+   "store": "Walmart",
+   "storeUrl": "https://www.walmart.com/ip/Hisense-75-Class-H5R1-Series-4K-UHD-HDR-Smart-Roku-TV-75H5R1-2026-Model-Full-Array-LED-Dolby-Vision-AI-4K-Upscaler-Game-Mode-Plus-DTS-Virtual-X-Noise/20272208349",
+   "usualPrice": 668.0,
+   "verdict": "SOLID",
+   "verdictBasis": "Walmart langsung: Now $328, was $668, Save $340, dijual/dikirim Walmart.com, '1K+ bought since yesterday'. Turun ke SOLID (bukan TRUE DEAL) karena model ini baru rilis Nov 2026: tidak ada riwayat harga yang membuktikan $668 pernah benar-benar dikenakan."
+  },
+  {
+   "category": "Audio",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 23,
+   "id": "D05",
+   "model": "ASIN B0FBTYSRQ3",
+   "product": "Sony WH-1000XM6 Wireless Noise Cancelling Headphones",
+   "salePrice": 348.0,
+   "sources": [
+    "CNN Underscored (27 Nov 2026, all-time low)",
+    "Digital Trends ($348, all-time low; list $459.99)",
+    "9to5Google ($348, Reg. $460)"
+   ],
+   "store": "Amazon",
+   "storeUrl": "https://www.amazon.com/dp/B0FBTYSRQ3",
+   "usualPrice": 449.99,
+   "verdict": "TRUE DEAL",
+   "verdictBasis": "All-time low menurut CNN Underscored 27 Nov 2026; $348 juga di Best Buy/Sony. Headphone flagship tahun ini di harga terendah yang pernah tercatat.",
+   "notes": "Variansi jangkar harga biasa: beberapa sumber menyebut list $459.99 (PCWorld, Gizmodo, 9to5Google, Digital Trends); $449.99 dipakai — angka konservatif (diskon 23%, bukan 24%)."
+  },
+  {
+   "category": "Audio",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 45,
+   "id": "D06",
+   "model": "ASIN B0GXW4L6TX, warna Dewdrop Mint",
+   "product": "Bose QuietComfort Headphones (2nd Gen)",
+   "salePrice": 199.0,
+   "sources": [
+    "DealsSpy / PopSci / MacRumors (list $359)",
+    "thelowprice (riwayat: $199 sejak 16 Nov)"
+   ],
+   "store": "Amazon",
+   "storeUrl": "https://www.amazon.com/dp/B0GXW4L6TX",
+   "usualPrice": 359.0,
+   "verdict": "SOLID",
+   "verdictBasis": "List $359 dikonfirmasi DealsSpy, PopSci, MacRumors. Tapi $199 sudah berlaku sejak 16 Nov dan paling sering $199 dalam 27 hari (thelowprice) — ini standing sale, bukan potongan baru Black Friday. Diskon vs list nyata, momentumnya tidak."
+  },
+  {
+   "category": "Audio",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 47,
+   "id": "D07",
+   "model": "ASIN B0C2W1KLSS",
+   "product": "Beats Studio Buds+ True Wireless Earbuds",
+   "salePrice": 89.95,
+   "sources": [
+    "getfindsy (dicek 28 Nov 2026)",
+    "MacObserver ($89.95 vs $169.95)",
+    "MacRumors ($89.95, 47% off)"
+   ],
+   "store": "Amazon",
+   "storeUrl": "https://www.amazon.com/dp/B0C2W1KLSS",
+   "usualPrice": 169.95,
+   "verdict": "TRUE DEAL",
+   "verdictBasis": "$89.95 dicek 28 Nov 2026 (getfindsy); harga sebelumnya $99.95 pada 8 Nov — ini low baru, bukan ulangan harga lama."
+  },
+  {
+   "category": "Audio",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 40,
+   "id": "D08",
+   "model": "SKU 6546812, Black",
+   "product": "Sony WF-1000XM5 True Wireless Noise Cancelling Earbuds",
+   "salePrice": 179.99,
+   "sources": [
+    "bestbuy.com (halaman produk, dibaca langsung)",
+    "CNN Underscored (lowest recorded price)"
+   ],
+   "store": "Best Buy",
+   "storeUrl": "https://www.bestbuy.com/product/sony-wf-1000xm5-true-wireless-noise-cancelling-earbuds-black/J7XSRH53VJ/sku/6546812",
+   "usualPrice": 299.99,
+   "verdict": "TRUE DEAL",
+   "verdictBasis": "Best Buy langsung: badge Black Friday Deal, $179.99 vs $299.99 (harga list launch Sony). CNN: 'nearly half off, lowest recorded price'.",
+   "notes": "Best Buy menampilkan comp value $328.00; $299.99 yang dipakai adalah harga list launch Sony (angka konservatif — diskon 40% vs 45% terhadap comp value)."
+  },
+  {
+   "category": "Audio",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 57,
+   "id": "D09",
+   "model": "Target A-89401490, Black",
+   "product": "Beats Studio Pro Bluetooth Wireless Headphones (Black)",
+   "salePrice": 149.99,
+   "sources": [
+    "target.com (halaman produk, crawl 28 Nov 2026)",
+    "cripsywire (harga jalanan 90 hari $169.99)",
+    "beastcompare (low BF 2025 $149.99; list dipotong ke $299.99 pada 22 Sep 2026)",
+    "MacRumors 18 Nov 2026 ($199 saat itu)"
+   ],
+   "store": "Target",
+   "storeUrl": "https://www.target.com/p/beats-studio-pro-bluetooth-wireless-headphones-black/-/A-89401490",
+   "usualPrice": 349.99,
+   "verdict": "SOLID",
+   "verdictBasis": "Target langsung (crawl 28 Nov 2026): $149.99, reg $349.99, save $200 (57% off), InStock. Menyamai low Black Friday 2025 ($149.99) dan $20 di bawah harga jalanan 90 hari $169.99 (cripsywire) — tapi bukan rekor baru: varian Pink di Target $139.99, dan Beats sendiri sudah memotong list ke $299.99 sejak 22 Sep 2026, jadi '57% off' melebih-lebihkan vs list saat ini (vs list $299.99 diskonnya 50%). Harga $199 awal Nov sudah tidak berlaku — Target menurunkannya lagi ke $149.99."
+  },
+  {
+   "category": "Laptop",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 23,
+   "id": "D10",
+   "model": "MDHE4LL/A, ASIN B0GR1JTFP8",
+   "notes": "ASIN B0GR1JTFP8 diambil dari URL outlink artikel MacObserver (tautan produk yang sama untuk listing MDHE4LL/A $999); fetch langsung halaman Amazon ditolak 403, jadi harga bersandar pada 3 sumber independen di atas, bukan pembacaan langsung halaman Amazon.",
+   "product": "Apple MacBook Air 13\" M5, 16GB, 512GB SSD (Midnight)",
+   "salePrice": 999.0,
+   "sources": [
+    "MacObserver (dicek 28 Nov 2026, seller Amazon.com)",
+    "Slickdeals ($1,049 pada 23 Nov; $989.10 tercatat 23 Nov)",
+    "AppleInsider price tracker ($999, update 28 Nov 2026 03:14 UTC)"
+   ],
+   "store": "Amazon",
+   "storeUrl": "https://www.amazon.com/dp/B0GR1JTFP8",
+   "usualPrice": 1299.0,
+   "verdict": "TRUE DEAL",
+   "verdictBasis": "MacObserver dicek 28 Nov 2026: $999 di Amazon, seller Amazon.com, In Stock, model MDHE4LL/A; $300 di bawah harga Apple $1,299 dan $200 di bawah harga pelajar $1,199. Harga turun beruntun: $1,049 (23 Nov) lalu $999 (28 Nov). Kaveat jujur: Apple menaikkan harga Juni 2026 (launch $1,099 menjadi $1,299) — $999 tetap $100 di bawah harga launch awal. Slickdeals sempat mencatat $989.10 pada 23 Nov untuk varian sama — harga bergerak per hari/warna."
+  },
+  {
+   "category": "Laptop",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 30,
+   "id": "D11",
+   "model": "83VA001PUS, SKU 6673556",
+   "product": "Lenovo LOQ 15.6\" 2K Gaming Laptop, Ryzen 7, RTX 5050, 16GB, 512GB",
+   "salePrice": 1049.99,
+   "sources": [
+    "bestbuy.com (halaman produk, dibaca langsung)"
+   ],
+   "store": "Best Buy",
+   "storeUrl": "https://www.bestbuy.com/product/lenovo-loq-15-6-2k-gaming-laptop-amd-ryzen-7-170-2025-16gb-memory-nvidia-geforce-rtx-5050-512gb-storage-eclipse-black/JJGH3K2C7T/sku/6673556",
+   "usualPrice": 1499.99,
+   "verdict": "TRUE DEAL",
+   "verdictBasis": "Best Buy langsung: Save $450 dari comp value $1,499.99. Laptop gaming RTX 5050 di $1,049.99 — potongan $450 terverifikasi di halaman toko."
+  },
+  {
+   "category": "Laptop",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 44,
+   "id": "D12",
+   "model": "14-mh0013dx, SKU 6690110",
+   "notes": "Harga biasa $799.99 terverifikasi di halaman Best Buy (Save $350 / Comp. Value $799.99) oleh kritik W1 — PERTAHANKAN D12, verdict tetap SOLID (riwayat harga model baru ini tetap tipis).",
+   "product": "HP OmniBook 5 14\" 2K OLED Touchscreen Laptop, Intel Core 5, 8GB, 256GB (Starlit Blue)",
+   "salePrice": 449.99,
+   "sources": [
+    "bestbuy.com (harga jual $449.99 + Save $350 + Comp. Value $799.99, dibaca langsung — kritik W1, crawl 29 Nov 01:17 WIB)",
+    "TradingView/Benzinga (harga biasa $799.99, 'down $350')"
+   ],
+   "store": "Best Buy",
+   "storeUrl": "https://www.bestbuy.com/product/hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-2026-8gb-memory-256gb-storage-starlit-blue/J3KSW748W6/sku/6690110",
+   "usualPrice": 799.99,
+   "verdict": "SOLID",
+   "verdictBasis": "Harga jual $449.99 + harga biasa $799.99 terverifikasi langsung di halaman Best Buy (Save $350, Comp. Value $799.99 — kritik W1). Verdict ditahan di SOLID karena riwayat harga model baru ini tetap tipis; situs wajib menulis sumber harga biasa."
+  },
+  {
+   "category": "Tablet",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 16,
+   "id": "D13",
+   "model": "MD4A4LL/A, ASIN B0DZ75TN5F",
+   "product": "Apple iPad 11\" A16, 128GB Wi-Fi (Blue)",
+   "salePrice": 379.0,
+   "sources": [
+    "MacRumors (lowest post-hike price)",
+    "Slickdeals ($379 Blue/Silver)",
+    "TweakTown 27 Nov 2026",
+    "SanePrice ($379 per 27 Nov 2026 12:32 AM PST)"
+   ],
+   "store": "Amazon",
+   "storeUrl": "https://www.amazon.com/dp/B0DZ75TN5F",
+   "usualPrice": 449.0,
+   "verdict": "SOLID",
+   "verdictBasis": "MacRumors: lowest post-hike price; Slickdeals: Blue/Silver $379 di Amazon; TweakTown 27 Nov 2026: $379 untuk Blue dan Silver. Tapi konteks jujur: $279 pada Black Friday tahun lalu, sebelum Apple menaikkan harga Juni 2026 ($349 menjadi $449). Diskon nyata vs harga hari ini, bukan rekor sepanjang masa."
+  },
+  {
+   "category": "Tablet",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 30,
+   "id": "D14",
+   "model": "ASIN B0FGKTLFGD",
+   "product": "Samsung Galaxy Tab S11 128GB Wi-Fi",
+   "salePrice": 699.99,
+   "sources": [
+    "dealmania (28 Nov 2026)",
+    "dealectric (27 Nov 2026)",
+    "9to5Google",
+    "beastcompare (harga sama di awal musim gugur)"
+   ],
+   "store": "Amazon",
+   "storeUrl": "https://www.amazon.com/dp/B0FGKTLFGD",
+   "usualPrice": 999.99,
+   "verdict": "SOLID",
+   "verdictBasis": "Dikonfirmasi dealmania (update 28 Nov 2026), dealectric (27 Nov 2026), 9to5Google. Kaveat jujur: Tab S11 launch di $799.99; Samsung menaikkan list ke $999.99 pada April 2026, jadi $699.99 hanya $100 di bawah harga launch — dan harga ini sudah sama di awal musim gugur (beastcompare, dicek 28 Nov 2026). '30% off' benar vs list hari ini, menyesatkan vs harga launch."
+  },
+  {
+   "category": "Gaming",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 9,
+   "id": "D15",
+   "model": "SKU 6689812",
+   "notes": "ASIN Amazon ambigu (dua kandidat B0F5TD7BK7 vs B0HGHB3V16 untuk bundle yang tampak sama) — sengaja dipilih Best Buy yang listingnya tidak ambigu dan terverifikasi langsung.",
+   "product": "Nintendo Switch 2 + Mario Kart World Bundle (256GB, + 3 bln Switch Online)",
+   "salePrice": 499.99,
+   "sources": [
+    "bestbuy.com (halaman produk, dibaca langsung)",
+    "CNN Underscored ('negates the recent price bump')",
+    "Polygon (22 Nov-5 Des 2026)",
+    "XDA / TweakTown ($499.99 di Amazon, Best Buy, Walmart)"
+   ],
+   "store": "Best Buy",
+   "storeUrl": "https://www.bestbuy.com/product/switch-2-mario-kart-world-bundle/J7GSL57WWG/sku/6689812",
+   "usualPrice": 549.99,
+   "verdict": "ROUTINE",
+   "verdictBasis": "Best Buy langsung: $499.99, 'Black Friday Deal! Save $50 from 11/22-12/5', InStock, SKU 6689812. Tapi $499.99 = harga konsol saja SETELAH Nintendo menaikkan harga 1 Sep 2026 ($449.99 menjadi $499.99) — bundle ini hanya mengembalikan hitungan harga launch ($449.99 konsol + game), bukan potongan nyata. CNN: 'This $50 discount effectively negates the system's recent price bump, bringing this bundle back to its launch price.' Deal ini sengaja dipertahankan sebagai contoh ROUTINE: situs yang jujur harus berani bilang 'ini bukan deal'."
+  },
+  {
+   "category": "Gaming",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 28,
+   "id": "D16",
+   "model": "CFI-ZCT1W, ASIN B0CQKLS4RP",
+   "product": "PlayStation DualSense Wireless Controller (White)",
+   "salePrice": 54.0,
+   "sources": [
+    "dealnews (all-time low Amazon)",
+    "elite.deals (dicek 28 Nov 2026, 2x)",
+    "talospc ($54.99 Midnight Black, 28 Nov 2026)"
+   ],
+   "store": "Amazon",
+   "storeUrl": "https://www.amazon.com/dp/B0CQKLS4RP",
+   "usualPrice": 74.99,
+   "verdict": "TRUE DEAL",
+   "verdictBasis": "All-time low Amazon menurut dealnews; di bawah rata-rata 90 hari $72; dicek 28 Nov 2026 03:42 dan 07:45 AM PST (elite.deals). Putih $54, Midnight Black $54.99 (talospc, 28 Nov 2026)."
+  },
+  {
+   "category": "Wearable",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 25,
+   "id": "D17",
+   "model": "MJED4LS/A, ASIN B0HJ9ZXCSD",
+   "notes": "Harga bervariasi per varian/waktu: Slickdeals mencatat $329 untuk varian yang sama di thread 14 Nov; $299 adalah harga varian Light Gold S/M pada 25-26 Nov.",
+   "product": "Apple Watch Series 12 GPS 42mm, Light Gold Aluminum, Sand Sport Band S/M",
+   "salePrice": 299.0,
+   "sources": [
+    "MacObserver (dicek 25 Nov 2026, seller Amazon.com)",
+    "MacRumors",
+    "AppleInsider",
+    "Kotaku (26 Nov 2026)"
+   ],
+   "store": "Amazon",
+   "storeUrl": "https://www.amazon.com/dp/B0HJ9ZXCSD",
+   "usualPrice": 399.0,
+   "verdict": "TRUE DEAL",
+   "verdictBasis": "MacObserver dicek 25 Nov 2026: $299 di Amazon, seller Amazon.com, In Stock, label Black Friday Deal, varian Light Gold/Sand S/M. MacRumors + AppleInsider + Kotaku (26 Nov) mengonfirmasi $299. Lebih baik dari promo Apple sendiri ($399 + gift card $50, 27-30 Nov) — potongan $100 tunai mengalahkan kredit toko $50."
+  },
+  {
+   "category": "Wearable",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 33,
+   "id": "D18",
+   "model": "010-02810-00, ASIN B0BS1T9J4Y",
+   "notes": "Satu pelacak (techdeals.net) menunjukkan $295 per 28 Nov 01:20 UTC — harga bergerak; $299.99 dipakai karena dikonfirmasi MacObserver + garmin.com pada 28 Nov.",
+   "product": "Garmin Forerunner 265 Running Smartwatch 46mm, Black/Powder Gray",
+   "salePrice": 299.99,
+   "sources": [
+    "MacObserver (dicek 28 Nov 2026)",
+    "productbible (dicek 22 Nov 2026; garmin.com sama)",
+    "garminnews / gearculture / feldren (record low)",
+    "repreturn (baseline Okt $440)"
+   ],
+   "store": "Amazon",
+   "storeUrl": "https://www.amazon.com/dp/B0BS1T9J4Y",
+   "usualPrice": 449.99,
+   "verdict": "TRUE DEAL",
+   "verdictBasis": "MacObserver dicek 28 Nov 2026: $299.99 di Amazon, seller Amazon.com, In Stock, badge Cyber Monday Deal; garmin.com sendiri menjual di harga sama ($299.99 vs reguler $449.99) — potongan $150 nyata dari dua sisi. Record low (feldren, techresearchonline, dansdeals). Repreturn: harga akhir Okt $440, jadi potongan nyata ~$140 vs harga jalanan, bukan hanya vs list."
+  },
+  {
+   "category": "Kitchen",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 30,
+   "id": "D19",
+   "model": "KSM150PSMH, ASIN B0769ZQWH7",
+   "product": "KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer KSM150PS (Milkshake)",
+   "salePrice": 349.95,
+   "sources": [
+    "PopSci",
+    "productbible (24 Nov 2026)",
+    "beastcompare/Keepa (terendah 3 bln, rata-rata $427.95)",
+    "the-gadgeteer ($349 Juniper/Milkshake)"
+   ],
+   "store": "Amazon",
+   "storeUrl": "https://www.amazon.com/dp/B0769ZQWH7",
+   "usualPrice": 499.99,
+   "verdict": "SOLID",
+   "verdictBasis": "PopSci + productbible (24 Nov 2026): $349.95 vs list $499.99. Beastcompare (Keepa): terendah 3 bulan, $78 di bawah rata-rata 3 bulan $427.95; harga ini sudah berlaku sejak ~22 Okt. Bukan all-time low (terendah $259, Des 2019) dan harga jalanan memang ~$350 — diskon vs list nyata, tapi $349.95 bukan harga yang mengejutkan."
+  },
+  {
+   "category": "Kitchen",
+   "checkedAtWIB": "2026-11-29 01:15 WIB",
+   "discountPct": 50,
+   "id": "D20",
+   "model": "ENV90B, Walmart item 2258193826",
+   "notes": "Satu crawl Walmart sempat menampilkan 'was $94.97' (bukan $119) — harga coret Walmart berubah-ubah antar crawl. Harga biasa yang dipakai $119 = MSRP/produk, dicatat variansinya di data.md. Kutipan Tasting Table membahas varian Vertuo Pop+, bukan Pop ENV90B — tidak dipakai sebagai sumber harga.",
+   "product": "Nespresso Vertuo Pop Coffee and Espresso Maker by De'Longhi (Liquorice Black)",
+   "salePrice": 59.0,
+   "sources": [
+    "walmart.com (halaman produk, dibaca langsung, beberapa crawl)",
+    "dealnews ($59, was $119)",
+    "TechRadar"
+   ],
+   "store": "Walmart",
+   "storeUrl": "https://www.walmart.com/ip/Nespresso-Vertuo-Pop-by-De-Longhi-Coffee-and-Espresso-Maker-with-Coffee-Tasting-Set-Black/2258193826",
+   "usualPrice": 119.0,
+   "verdict": "TRUE DEAL",
+   "verdictBasis": "Walmart langsung: Now $59.00, was $119.00, Save $60, badge Black Friday Deal, banyak dibeli ('bought since yesterday' bergerak antar crawl: 5K+ lalu 2K+), dijual/dikirim Walmart.com. Setengah harga MSRP, badge resmi."
+  }
+ ],
+ "meta": {
+  "bounty": "black-friday-deal-finder-01",
+  "checkNote": "Jam cek = pass verifikasi akhir W1 (29 Nov 2026 ~01:15 WIB). Harga-harga di bawah diverifikasi dari sumber yang dicek 27-28 Nov 2026 (waktu AS) dan dikunci pada pass ini. Harga bisa berubah; situs wajib menampilkan stempel jam cek ini.",
+  "checkedAtWIB": "2026-11-29 01:15 WIB",
+  "counts": {
+   "amazon": 10,
+   "bestbuy": 6,
+   "categories": 7,
+   "deals": 20,
+   "stores": 4,
+   "target": 1,
+   "walmart": 3
+  },
+  "skill": "makefun-profesi-chain v1.15 LIVE",
+  "stage": "W1 Analis — Tahap 1-2",
+  "verdictNote": "PRICE TRAP didefinisikan di data.md tapi tidak ada deal putaran ini yang memenuhinya (harga jual di atas harga jalanan 90 hari). Itu temuan, bukan kekosongan: tidak ada jebakan di 20 deal ini.",
+  "verdicts": {
+   "PRICE TRAP": 0,
+   "ROUTINE": 1,
+   "SOLID": 8,
+   "TRUE DEAL": 11
+  },
+  "version": "V2"
+ }
+}

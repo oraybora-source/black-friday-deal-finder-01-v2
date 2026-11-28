@@ -1,0 +1,454 @@
+/* truePrice.css — True Price visual system (desain.md, konsep C "Meja Verdict").
+   Token 3 lapis (WS-3.4): primitif -> semantik -> komponen. Komponen hanya
+   memakai token semantik. Tanpa font eksternal, tanpa CDN, tanpa network.
+   Palet: kertas #FAF6EF + tinta #191D21 + 1 aksen biru #1D4ED8 (6,70:1 vs
+   putih — koreksi F-3 kritik W2). Skala tipe modular 1,25 dari 16 px,
+   6 tangga, 2 bobot (400/700). Skala spasi 4/8 px. */
+
+/* ---- Primitif ---- */
+:root {
+  --paper-hex: #FAF6EF;
+  --surface-hex: #FFFFFF;
+  --ink-hex: #191D21;
+  --ink-soft-hex: #4B5563;
+  --line-hex: #D9D2C4;
+  --accent-hex: #1D4ED8;
+  --verdict-true-hex: #166534;
+  --verdict-solid-hex: #92400E;
+  --verdict-routine-hex: #475569;
+  --verdict-trap-hex: #B91C1C;
+  --save-bg-hex: #DCFCE7;
+  --not-deal-bg-hex: #EDEAE2;
+  /* ---- Semantik ---- */
+  --paper: var(--paper-hex);
+  --surface: var(--surface-hex);
+  --ink: var(--ink-hex);
+  --ink-soft: var(--ink-soft-hex);
+  --line: var(--line-hex);
+  --accent: var(--accent-hex);
+  --verdict-true: var(--verdict-true-hex);
+  --verdict-solid: var(--verdict-solid-hex);
+  --verdict-routine: var(--verdict-routine-hex);
+  --verdict-trap: var(--verdict-trap-hex);
+  --save-bg: var(--save-bg-hex);
+  --not-deal-bg: var(--not-deal-bg-hex);
+  --radius: 8px;
+}
+
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1, h2, h3, .site-name {
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h1 { font-size: 39px; line-height: 1.05; margin: 0 0 8px; }
+h2 { font-size: 25px; margin: 0 0 8px; }
+h3 { font-size: 20px; margin: 0 0 8px; }
+
+a { color: var(--accent); }
+a:visited { color: var(--accent); }
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button { font: inherit; cursor: pointer; }
+
+/* ---- Header / nav ---- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 64px;
+  padding: 8px 24px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.site-name { font-size: 25px; font-weight: 700; margin: 0; }
+.site-header nav {
+  margin-left: auto;
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.site-header nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 4px;
+}
+.site-header nav a:hover { color: var(--accent); text-decoration: underline; }
+.nav-menu { display: none; }
+
+main { max-width: 1180px; margin: 0 auto; padding: 0 24px 48px; }
+section { padding: 48px 0 0; }
+.section-intro { max-width: 65ch; color: var(--ink-soft); margin: 0 0 24px; }
+
+/* ---- Hero ---- */
+.hero { padding-top: 48px; }
+.hero-sub {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 20px;
+  margin: 0 0 16px;
+}
+.hero-message { font-size: 20px; max-width: 65ch; margin: 0 0 24px; }
+.hero-numbers {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin: 0 0 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.hero-numbers div { margin: 0; }
+.hero-numbers dt {
+  font-size: 13px;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.hero-numbers dd { margin: 0; }
+.hero-num { font-size: 31px; font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.hero-unit { font-size: 16px; color: var(--ink-soft); }
+.hero-stamp { font-size: 13px; color: var(--ink-soft); margin: 0 0 16px; }
+.hero-actions { margin: 0; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.hero-reject { font-weight: 700; }
+
+.btn-primary {
+  display: inline-block;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-weight: 700;
+  padding: 12px 16px;
+  border: 2px solid var(--accent);
+  border-radius: 6px;
+  text-decoration: none;
+  min-height: 44px;
+}
+.btn-primary:visited { color: #FFFFFF; }
+.btn-primary:hover { background: var(--ink); border-color: var(--ink); }
+
+/* ---- Finder (sticky filter bar) ---- */
+/* The bar is sticky against the .finder-scope wrapper (loop-back #1,
+   F-QC-5), NOT against the whole page: sticky positions against its
+   containing block, and the old section#find was too short — the bar
+   scrolled away with the grid (rect top −1112). The scope wrapper runs
+   from the bar to the end of the deal grid, so the bar sticks at
+   top:64px (below the sticky header) for the whole grid scroll, then
+   scrolls away with its container once the grid ends — it must NOT
+   cover the "Not a deal" section, or Shot 4 (D15 + chart in one frame)
+   would be hidden behind it. z-index is required here: the receipt
+   cards are position:relative and come later in the DOM, so without it
+   they would paint over the stuck bar. */
+.finder { position: relative; z-index: 10; }
+.finder-bar {
+  position: sticky;
+  top: 64px;
+  z-index: 10;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.search-row { display: flex; gap: 8px; align-items: end; flex-wrap: wrap; }
+.search-row label { font-weight: 700; display: block; margin-bottom: 4px; }
+.search-row .search-field { flex: 1 1 280px; }
+#searchDeals {
+  width: 100%;
+  font: inherit;
+  padding: 12px 16px;
+  border: 2px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  min-height: 44px;
+}
+#searchDeals::placeholder { color: var(--ink-soft); }
+#searchDeals:focus { border-color: var(--accent); outline: 3px solid var(--accent); outline-offset: 1px; }
+.btn-filter-toggle { display: none; }
+
+.chip-groups { margin-top: 16px; }
+.chip-group {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0 0 8px;
+}
+.chip-group-label { font-size: 13px; font-weight: 700; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.05em; margin-right: 8px; }
+.chip {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 16px;
+  min-height: 44px;
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+.chip:hover { border-color: var(--accent); }
+.chip[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+  font-weight: 700;
+}
+/* × marks a removable filter (C-2, loop-back #1): only an ACTIVE
+   non-default filter chip gets it ("TRUE DEAL ×" reads as "clear this
+   filter"). The default All/Any chips show no ×, and neither do the
+   sort chips — a sort has no "clear" action, so a × on it would lie. */
+.chip[data-group][aria-pressed="true"]:not(.chip-all)::after { content: " ×"; }
+.trap-note { font-size: 13px; color: var(--ink-soft); margin: 0 0 8px; }
+.result-line { font-weight: 700; margin: 8px 0 0; font-variant-numeric: tabular-nums; }
+.btn-reset {
+  margin-top: 8px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px 16px;
+  min-height: 44px;
+  font-weight: 700;
+}
+.btn-reset:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ---- Empty state (designed, not blank) ---- */
+.empty-state {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-top: 16px;
+}
+.empty-state h3 { margin-top: 0; }
+.empty-state p { max-width: 65ch; }
+
+/* ---- Receipt cards ---- */
+.spotlight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.deal-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.deal-group-heading { grid-column: 1 / -1; margin: 32px 0 0; }
+.deal-group-heading:first-child { margin-top: 0; }
+
+.receipt-card {
+  position: relative;
+  display: flex;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.verdict-strip { flex: 0 0 6px; }
+.verdict-strip.verdict-true { background: var(--verdict-true); }
+.verdict-strip.verdict-solid { background: var(--verdict-solid); }
+.verdict-strip.verdict-routine { background: var(--verdict-routine); }
+.verdict-strip.verdict-trap { background: var(--verdict-trap); }
+.card-body { padding: 16px; min-width: 0; flex: 1; }
+.card-kicker {
+  font-size: 13px;
+  color: var(--ink-soft);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+.card-name { font-size: 16px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 700; line-height: 1.25; margin: 0 0 8px; }
+.card-spotlight-why { font-size: 16px; font-weight: 700; color: var(--verdict-true); margin: 0 0 8px; }
+.card-price {
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.card-price .currency { font-size: 0.75em; font-weight: 400; }
+.card-usual { font-size: 16px; font-weight: 400; color: var(--ink-soft); }
+.card-discount { font-size: 16px; margin: 4px 0 0; font-variant-numeric: tabular-nums; }
+.card-save { color: var(--verdict-true); font-weight: 700; }
+.receipt-rule { border: 0; border-top: 2px dashed var(--line); margin: 16px 0; }
+.card-verdict { margin: 0 0 8px; }
+.verdict-label { font-size: 16px; font-weight: 700; }
+.verdict-label.verdict-true { color: var(--verdict-true); }
+.verdict-label.verdict-solid { color: var(--verdict-solid); }
+.verdict-label.verdict-routine { color: var(--verdict-routine); }
+.verdict-label.verdict-trap { color: var(--verdict-trap); }
+.verdict-reason { display: block; margin-top: 4px; }
+.card-stock-note { font-size: 13px; color: var(--ink-soft); margin: 0 0 8px; }
+.card-stamp { font-size: 13px; color: var(--ink-soft); margin: 0 0 16px; }
+.card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.btn-store {
+  display: inline-block;
+  color: var(--accent);
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  border-radius: 6px;
+  padding: 12px 16px;
+  font-weight: 700;
+  text-decoration: none;
+  min-height: 44px;
+}
+.btn-store:hover { background: var(--accent); color: #FFFFFF; }
+.btn-save, .btn-detail {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px 16px;
+  min-height: 44px;
+  font-weight: 700;
+}
+.btn-save:hover, .btn-detail:hover { border-color: var(--accent); color: var(--accent); }
+.btn-save[aria-pressed="true"] {
+  background: var(--save-bg);
+  border-color: var(--verdict-true);
+  color: var(--verdict-true);
+}
+.card-detail { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 16px; }
+.card-detail p { margin: 0 0 8px; }
+.card-detail-sources, .card-detail-facts, .card-caveat { font-size: 13px; color: var(--ink-soft); }
+
+/* Spotlight cards: bigger name, price, strip */
+.receipt-spotlight .verdict-strip { flex-basis: 8px; }
+.receipt-spotlight .card-name { font-size: 20px; }
+.receipt-spotlight .card-price { font-size: 39px; }
+
+/* ---- Not a deal ---- */
+.not-a-deal {
+  background: var(--not-deal-bg);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-top: 48px;
+}
+.not-a-deal-card { max-width: 720px; }
+.not-a-deal-note { max-width: 65ch; margin: 16px 0 0; }
+
+/* ---- How we check ---- */
+.method-steps { max-width: 65ch; padding-left: 24px; }
+.method-steps li { margin-bottom: 8px; }
+.hikes { max-width: 65ch; padding-left: 24px; }
+.hikes li { margin-bottom: 8px; }
+.verdict-legend { max-width: 65ch; }
+.verdict-legend div { margin-bottom: 8px; }
+.verdict-legend dt { display: inline; }
+.verdict-legend dd { display: inline; margin: 0 0 0 8px; }
+.limits { max-width: 65ch; color: var(--ink-soft); }
+
+/* ---- Discount chart ---- */
+/* Bar spacing tightened (loop-back #1, F-QC-3): the D15-card-top to
+   Gaming-bar-bottom span must fit one 1440x900 frame under the sticky
+   header (D15 top at viewport y~70, so the span must be <=830, not
+   just <=900). Row gap 8->2 px, subtitle gap 16->8 px, figure top
+   margin 24->12 px — 56 px saved, all 7 bars + labels + title +
+   source intact and readable; no content cut. */
+.discount-chart { margin: 12px 0 24px; max-width: 720px; }
+.chart-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+.chart-subtitle { color: var(--ink-soft); margin: 0 0 8px; }
+.chart-row { margin-bottom: 2px; }
+.chart-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  text-align: left;
+  min-height: 44px;
+}
+.chart-bar:hover .chart-name { color: var(--accent); text-decoration: underline; }
+.chart-bar:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.chart-name { flex: 0 0 88px; font-weight: 700; }
+.chart-track { flex: 1; background: var(--paper); border: 1px solid var(--line); border-radius: 4px; height: 24px; overflow: hidden; }
+.chart-fill { display: block; height: 100%; background: var(--ink-soft); }
+.chart-fill-top { background: var(--accent); }
+.chart-value { flex: 0 0 220px; font-variant-numeric: tabular-nums; font-weight: 700; }
+.chart-axis { font-size: 13px; color: var(--ink-soft); margin: 8px 0; }
+.chart-note, .chart-source { font-size: 13px; color: var(--ink-soft); max-width: 65ch; }
+
+/* ---- Footer ---- */
+.site-footer {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+.site-footer p { max-width: 65ch; }
+
+/* ---- Responsive: breakpoints follow content ---- */
+@media (max-width: 1080px) {
+  .spotlight-grid, .deal-list { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 840px) {
+  .chart-value { flex-basis: 180px; }
+}
+@media (max-width: 720px) {
+  main { padding: 0 16px 48px; }
+  h1 { font-size: 31px; }
+  .site-header { padding: 8px 16px; gap: 16px; flex-wrap: wrap; }
+  .site-header nav { display: none; margin-left: 0; flex-basis: 100%; flex-direction: column; gap: 0; overflow-x: visible; }
+  .site-header.nav-open nav { display: flex; }
+  .site-header nav a { padding: 12px 4px; border-top: 1px solid var(--line); }
+  .nav-menu {
+    display: inline-block;
+    margin-left: auto;
+    background: var(--surface);
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    border-radius: 6px;
+    padding: 12px 16px;
+    min-height: 44px;
+    font-weight: 700;
+  }
+  .finder-bar { top: 64px; }
+  .spotlight-grid, .deal-list { grid-template-columns: 1fr; }
+  .hero-numbers { gap: 16px; }
+  .hero-num { font-size: 25px; }
+  .btn-filter-toggle {
+    display: inline-block;
+    background: var(--surface);
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    border-radius: 6px;
+    padding: 12px 16px;
+    min-height: 44px;
+    font-weight: 700;
+  }
+  .chip-groups { display: none; }
+  .finder-bar.filters-open .chip-groups { display: block; }
+  .chip-group { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+  .chip { flex: 0 0 auto; }
+  .chart-name { flex-basis: 72px; }
+  .chart-value { flex-basis: 150px; font-size: 13px; }
+  .not-a-deal { padding: 16px; }
+}
